@@ -1,0 +1,67 @@
+{
+    "hero": {
+        "title": {
+            "tr": "Bize Ulaşın",
+            "en": "Contact Us"
+        },
+        "subtitle": {
+            "tr": "Wellcalm ekibi olarak size yardımcı olmak için buradayız. Her türlü soru, görüş ve öneriniz için formu doldurabilir veya doğrudan bize ulaşabilirsiniz.",
+            "en": "We are here to help you as the Wellcalm team. You can fill out the form or contact us directly for any questions, opinions, and suggestions."
+        }
+    },
+    "contactInfo": {
+        "email": {
+            "address": "destek@wellcalm.com",
+            "subtitle": {
+                "tr": "7/24 Yanıtlamaya hazırız.",
+                "en": "Ready to answer 24/7."
+            }
+        },
+        "phone": {
+            "number": "+90 212 123 45 67",
+            "subtitle": {
+                "tr": "Bizi her zaman arayabilirsiniz.",
+                "en": "You can call us anytime."
+            }
+        },
+        "office": {
+            "address": "Levent Loft, Büyükdere Cd. No:201\nBeşiktaş, İstanbul",
+            "title": {
+                "tr": "Ofisimiz",
+                "en": "Our Office"
+            }
+        }
+    },
+    "socialMedia": [
+        {
+            "platform": "instagram",
+            "url": "https://instagram.com/wellcalm",
+            "icon": "i-simple-icons-instagram"
+        },
+        {
+            "platform": "linkedin",
+            "url": "https://linkedin.com/company/wellcalm",
+            "icon": "i-simple-icons-linkedin"
+        },
+        {
+            "platform": "twitter",
+            "url": "https://twitter.com/wellcalm",
+            "icon": "i-simple-icons-twitter"
+        }
+    ],
+    "fastSupport": {
+        "title": {
+            "tr": "Hızlı Destek mi lazım?",
+            "en": "Need Fast Support?"
+        },
+        "description": {
+            "tr": "Sıkça Sorulan Sorular sayfamıza göz atarak en hızlı çözüme ulaşabilirsiniz.",
+            "en": "You can reach the fastest solution by browsing our Frequently Asked Questions page."
+        },
+        "linkText": {
+            "tr": "S.S.S.'ye Git",
+            "en": "Go to FAQ"
+        },
+        "linkUrl": "/faq"
+    }
+}

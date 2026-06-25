@@ -1,0 +1,27 @@
+server:
+  port: 8087
+
+spring:
+  application:
+    name: cms-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/wellcalm
+    username: ${DB_USERNAME:gurkanaydin}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 3
+      minimum-idle: 1
+      connection-timeout: 10000
+      idle-timeout: 300000
+      max-lifetime: 900000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+jwt:
+  secret: ${JWT_SECRET:wellcalm-secret-key-change-in-production-min-256-bits-long}
+
+logging:
+  level:
+    com.wellcalm: INFO

@@ -1,0 +1,109 @@
+{
+    "meta": {
+        "title": {
+            "tr": "Şirketler İçin | WellCalm",
+            "en": "For Companies | WellCalm"
+        },
+        "description": {
+            "tr": "WellCalm: Türkiye'nin en sevilen çalışan destek platformu. Tüm çözümleri tek uygulamada sunan kapsamı ile insan kaynakları profesyonellerinin, uzman çeşitliliği ve kolay kullanımı ile çalışanların en sevdiği uygulama!",
+            "en": "WellCalm: Turkey's most popular employee support platform. The favorite app of HR professionals with its comprehensive scope offering all solutions in one app, and of employees with its variety of experts and ease of use!"
+        }
+    },
+    "hero": {
+        "title": {
+            "tr": "Türkiye'nin en sevilen çalışan destek platformu",
+            "en": "Turkey's most loved employee support platform"
+        },
+        "description": {
+            "tr": "WellCalm; tüm çözümleri tek uygulamada sunan kapsamı ile insan kaynakları profesyonellerinin, uzman çeşitliliği ve kolay kullanımı ile çalışanların en sevdiği uygulama!",
+            "en": "WellCalm; the favorite application of human resources professionals with its scope offering all solutions in a single application, and of employees with its expert diversity and ease of use!"
+        },
+        "cta": {
+            "text": {
+                "tr": "Teklif alın",
+                "en": "Get an offer"
+            },
+            "link": "#contact-form"
+        },
+        "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
+    },
+    "references": {
+        "title": {
+            "tr": "100+ şirket, çalışanların iyi oluşu için bizi tercih ediyor:",
+            "en": "100+ companies choose us for their employees' well-being:"
+        },
+        "items": [
+            {
+                "name": "Danone",
+                "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Danone_logo.svg/2560px-Danone_logo.svg.png"
+            },
+            {
+                "name": "ING",
+                "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/ING_Group_N.V._Logo.svg/2560px-ING_Group_N.V._Logo.svg.png"
+            },
+            {
+                "name": "Toyota",
+                "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Toyota_EU.svg/2560px-Toyota_EU.svg.png"
+            },
+            {
+                "name": "Midas",
+                "logo": "https://mma.prnewswire.com/media/2083606/Midas_Logo.jpg?p=facebook"
+            },
+            {
+                "name": "Sigortam.net",
+                "logo": "https://cdn.aksigorta.com.tr/aksigorta-cdn/media/3160/sigortamnet.png"
+            }
+        ]
+    },
+    "resources_cta": {
+        "title": {
+            "tr": "Kurumlara özel üretilen kaynakları inceleyin",
+            "en": "Review resources created specifically for institutions"
+        },
+        "description": {
+            "tr": "Farklı sektörlere ve kurumların ihtiyaçlarına odaklanan e-kitaplar, vaka çalışmaları ve raporlar sunuyoruz.",
+            "en": "We offer e-books, case studies, and reports focusing on the needs of different sectors and institutions."
+        },
+        "button_text": {
+            "tr": "Kaynakları inceleyin",
+            "en": "Review resources"
+        },
+        "link": "/corporate/resources",
+        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=2070&auto=format&fit=crop"
+    },
+    "features": [
+        {
+            "icon": "i-lucide-users",
+            "title": {
+                "tr": "Uzman Desteği",
+                "en": "Expert Support"
+            },
+            "description": {
+                "tr": "Çalışanlarınız psikolog, diyetisyen ve spor eğitmenleriyle online görüşmeler yapabilir.",
+                "en": "Your employees can have online consultations with psychologists, dietitians, and fitness trainers."
+            }
+        },
+        {
+            "icon": "i-lucide-bar-chart-2",
+            "title": {
+                "tr": "Kapsamlı Raporlama",
+                "en": "Comprehensive Reporting"
+            },
+            "description": {
+                "tr": "Kullanım istatistikleri ve etki raporları ile yatırımınızın geri dönüşünü takip edin.",
+                "en": "Track the return on your investment with usage statistics and impact reports."
+            }
+        },
+        {
+            "icon": "i-lucide-calendar",
+            "title": {
+                "tr": "Etkinlikler ve Atölyeler",
+                "en": "Events and Workshops"
+            },
+            "description": {
+                "tr": "Kurumunuza özel online wellness seminerleri ve grup aktiviteleri düzenleyin.",
+                "en": "Organize online wellness seminars and group activities tailored to your organization."
+            }
+        }
+    ]
+}

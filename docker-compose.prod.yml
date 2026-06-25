@@ -1,0 +1,34 @@
+# Production overrides for wellcalm.app
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+
+services:
+  web-app:
+    environment:
+      - API_TARGET=http://api-gateway:8080
+      - NUXT_PUBLIC_API_BASE=/api
+      - NUXT_PUBLIC_WS_BASE=https://wellcalm.app/ws
+      - NUXT_PUBLIC_PEER_HOST=wellcalm.app
+      - NUXT_PUBLIC_PEER_PORT=443
+      - NUXT_PUBLIC_PEER_SECURE=true
+      - NODE_ENV=production
+      - NODE_OPTIONS=--max-old-space-size=80
+
+  mail-service:
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      MAIL_HOST: mailpit
+      MAIL_PORT: 1025
+      MAIL_FROM: noreply@wellcalm.app
+      APP_BASE_URL: https://wellcalm.app
+      JAVA_TOOL_OPTIONS: "-Xmx96m -Xms48m -XX:MaxMetaspaceSize=80m -XX:+UseSerialGC"
+
+  peerjs:
+    image: peerjs/peerjs-server
+    container_name: peerjs-server
+    ports:
+      - "9000:9000"
+    command: ["node", "peerjs.js", "--port", "9000"]
+    networks:
+      - wellcalm-network
+    restart: unless-stopped

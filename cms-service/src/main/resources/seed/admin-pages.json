@@ -1,0 +1,54 @@
+{
+    "pages": [
+        {
+            "id": "faq",
+            "slug": "sss",
+            "title": "Sıkça Sorulan Sorular",
+            "content": "<h2>SSS</h2><div class='faq-item'><h3>Randevu nasıl alınır?</h3><p>Uzman profilinden uygun saati seçerek kolayca randevu alabilirsiniz.</p></div><div class='faq-item'><h3>Ödeme yöntemleri nelerdir?</h3><p>Kredi kartı, banka kartı ve havale ile ödeme yapabilirsiniz.</p></div><div class='faq-item'><h3>İptal politikası nedir?</h3><p>Randevunuzdan 24 saat öncesine kadar ücretsiz iptal edebilirsiniz.</p></div>",
+            "metaTitle": "SSS | WellCalm",
+            "metaDescription": "WellCalm hakkında sıkça sorulan sorular ve cevapları.",
+            "status": "published",
+            "updatedAt": "2025-12-13T14:00:00"
+        },
+        {
+            "id": "contact",
+            "slug": "contact",
+            "title": "İletişim",
+            "content": "<h2>İletişim</h2><p>Bize her zaman ulaşabilirsiniz.</p><p><strong>E-posta:</strong> destek@wellcalm.com</p>",
+            "metaTitle": "İletişim | WellCalm",
+            "metaDescription": "WellCalm ile iletişime geçin. Destek ve sorularınız için bize ulaşın.",
+            "status": "published",
+            "updatedAt": "2025-12-20T12:00:00"
+        },
+        {
+            "id": "kvkk",
+            "slug": "kvkk",
+            "title": "KVKK Aydınlatma Metni",
+            "content": "<h2>Kişisel Verilerin Korunması</h2><p>WellCalm olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında kişisel verilerinizin güvenliğine önem veriyoruz.</p><h3>Toplanan Veriler</h3><p>Ad, soyad, e-posta, telefon numarası ve sağlık bilgileri.</p><h3>Verilerin Kullanımı</h3><p>Verileriniz yalnızca hizmet sunumu amacıyla kullanılmaktadır.</p>",
+            "metaTitle": "KVKK | WellCalm",
+            "metaDescription": "WellCalm KVKK aydınlatma metni ve kişisel verilerin korunması politikası.",
+            "status": "published",
+            "updatedAt": "2025-12-12T11:00:00"
+        },
+        {
+            "id": "privacy",
+            "slug": "gizlilik-politikasi",
+            "title": "Gizlilik Politikası",
+            "content": "<h2>Gizlilik Politikası</h2><p>Bu gizlilik politikası, WellCalm platformunu kullanırken toplanan bilgilerin nasıl kullanıldığını açıklar.</p><h3>Çerezler</h3><p>Platformumuz, deneyiminizi iyileştirmek için çerezler kullanmaktadır.</p>",
+            "metaTitle": "Gizlilik Politikası | WellCalm",
+            "metaDescription": "WellCalm gizlilik politikası ve çerez kullanımı hakkında bilgi.",
+            "status": "published",
+            "updatedAt": "2025-12-11T16:00:00"
+        },
+        {
+            "id": "terms",
+            "slug": "kullanim-kosullari",
+            "title": "Kullanım Koşulları",
+            "content": "<h2>Kullanım Koşulları</h2><p>WellCalm platformunu kullanarak aşağıdaki koşulları kabul etmiş sayılırsınız.</p><h3>Hesap Güvenliği</h3><p>Hesap bilgilerinizi güvende tutmak sizin sorumluluğunuzdadır.</p><h3>Hizmet Kullanımı</h3><p>Platform yalnızca kişisel kullanım için tasarlanmıştır.</p>",
+            "metaTitle": "Kullanım Koşulları | WellCalm",
+            "metaDescription": "WellCalm kullanım koşulları ve şartlar.",
+            "status": "draft",
+            "updatedAt": "2025-12-10T08:00:00"
+        }
+    ]
+}

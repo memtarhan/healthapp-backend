@@ -1,0 +1,42 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: payment-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/wellcalm
+    username: ${DB_USERNAME:gurkanaydin}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 3
+      minimum-idle: 1
+      connection-timeout: 10000
+      idle-timeout: 300000
+      max-lifetime: 900000
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      properties:
+        max.block.ms: 5000
+        request.timeout.ms: 5000
+        delivery.timeout.ms: 10000
+    consumer:
+      group-id: payment-service-group
+
+# PayTR Configuration
+paytr:
+  merchant-id: ${PAYTR_MERCHANT_ID:}
+  merchant-key: ${PAYTR_MERCHANT_KEY:}
+  merchant-salt: ${PAYTR_MERCHANT_SALT:}
+  test-mode: true
+  api-url: https://www.paytr.com/odeme/api/get-token
+
+logging:
+  level:
+    com.wellcalm: INFO

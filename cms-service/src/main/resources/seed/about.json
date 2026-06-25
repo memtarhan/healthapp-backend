@@ -1,0 +1,232 @@
+{
+    "meta": {
+        "title": {
+            "tr": "Hakkımızda",
+            "en": "About Us"
+        },
+        "description": {
+            "tr": "WellCalm hakkında bilgi edinin. Türkiye'nin en çok tercih edilen online psikolojik destek ve diyet altyapısı.",
+            "en": "Learn about WellCalm. Turkey's most preferred online psychological support and diet infrastructure."
+        }
+    },
+    "hero": {
+        "title": {
+            "tr": "Türkiye'nin En Çok Tercih Edilen Online Psikolojik Destek & Diyet Altyapısı",
+            "en": "Turkey's Most Preferred Online Psychological Support & Diet Infrastructure"
+        },
+        "image": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?q=80&w=2070&auto=format&fit=crop"
+    },
+    "intro": {
+        "title": {
+            "tr": "WellCalm Nedir?",
+            "en": "What is WellCalm?"
+        },
+        "description": {
+            "tr": "WellCalm, 1.000.000'dan fazla kullanıcının tercih ettiği bir yazılımdır. WellCalm'ın 2.000'i aşkın uzmana sunduğu teknolojik altyapısı sayesinde; danışanlar kaygı, stres, mutsuzluk, ilişki ve iş sorunları ve diğer çeşitli esenlik ihtiyaçları için güvenle online psikolojik destek hizmeti; iyi beslenme ve diyet hedefleri için diyetisyen hizmeti alabilirler. WellCalm, psikoloji, diyetisyenlik ve psikiyatri alanlarında bir araya getirdiği uzmanlarla kullanıcıların iyi oluşuna katkı sağlamayı amaçlar.\n\n%100 gizlilik ve anonimlik sağlamak için uzmanlarla gerçekleştirilen seansların hiçbiri üçüncü bir tarafça görüntülenemez veya kaydedilemez. Tüm ödemeleriniz şifreli sayfalarda işlenir.",
+            "en": "WellCalm is a software preferred by over 1,000,000 users. Thanks to the technological infrastructure WellCalm offers to over 2,000 experts; clients can safely receive online psychological support services for anxiety, stress, unhappiness, relationship and work problems, and various other well-being needs; and dietitian services for good nutrition and diet goals. WellCalm aims to contribute to the well-being of users with experts it brings together in the fields of psychology, dietetics, and psychiatry.\n\nTo ensure 100% privacy and anonymity, none of the sessions held with experts can be viewed or recorded by a third party. All your payments are processed on encrypted pages."
+        },
+        "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop"
+    },
+    "why_online": {
+        "title": {
+            "tr": "Neden Online Hizmet?",
+            "en": "Why Online Service?"
+        },
+        "description": {
+            "tr": "Çok sayıda bilimsel araştırma, online psikolojik desteğin yaşam kalitesini artırmada ve kaygı, düşük mod, stres ve diğer psikolojik sıkıntıların belirtilerini azaltmada en az yüz yüze destek kadar etkili olduğunu göstermektedir. Ayrıca, bazı araştırmalarda, online terapi kullanıcıları, seanslarını online gerçekleştirmenin kolaylığı nedeniyle daha yüksek memnuniyet bildirmektedir.\n\nAynı şekilde online diyetisyen görüşmeleri de iyi yaşam ve beslenme alışkanlıklarının sürdürülebilirliğini artırabilir. Uzman görüşmelerine erişimi kolaylaştırarak zaman ve mekan sınırlamalarını ortadan kaldırır.\n\nGörüşmelerinize kendinizi rahat hissettiğiniz herhangi bir yerden başlayın, trafikte harcadığınız zamandan ve paradan tasarruf edin.",
+            "en": "Numerous scientific studies show that online psychological support is at least as effective as face-to-face support in improving quality of life and reducing symptoms of anxiety, low mood, stress, and other psychological distress. Additionally, in some studies, online therapy users report higher satisfaction due to the convenience of conducting their sessions online.\n\nSimilarly, online dietitian consultations can increase the sustainability of good living and eating habits. It removes time and space limitations by facilitating access to expert opinions.\n\nStart your sessions from anywhere you feel comfortable, save time and money spent in traffic."
+        },
+        "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop"
+    },
+    "features": {
+        "title": {
+            "tr": "Neden WellCalm?",
+            "en": "Why WellCalm?"
+        },
+        "items": [
+            {
+                "icon": "i-lucide-award",
+                "title": {
+                    "tr": "Uzman Kadro",
+                    "en": "Expert Staff"
+                },
+                "description": {
+                    "tr": "WellCalm altyapısını kullanan online uzman psikologlar, Türkiye'de denkliği olan yüksek lisanslarını tamamlamış detaylı inceleme ve mülakat süreçlerinden geçmiş uzman psikologlardan oluşmaktadır. Diyetisyenler alanında lisanslı, deneyimli ve danışan takibinde uzmanlaşmıştır. Psikiyatristler ise mesleki yetkinliği belgelenmiş, tanı koyma ve ilaç düzenleme yetkisine sahip hekimlerdir.",
+                    "en": "Online expert psychologists using the WellCalm infrastructure consist of expert psychologists who have completed their master's degrees with equivalence in Turkey and have passed detailed examination and interview processes. Dietitians are licensed, experienced in the field, and specialized in client follow-up. Psychiatrists are physicians whose professional competence is documented and who have the authority to diagnose and regulate medication."
+                }
+            },
+            {
+                "icon": "i-lucide-cpu",
+                "title": {
+                    "tr": "Gelişmiş Algoritma",
+                    "en": "Advanced Algorithm"
+                },
+                "description": {
+                    "tr": "WellCalm gelişmiş algoritması, kayıt sırasında yanıtladığınız sorulara göre, ihtiyacınıza uygun uzmanlara ulaşmanızı sağlar.",
+                    "en": "The WellCalm advanced algorithm ensures that you reach experts suitable for your needs based on the questions you answer during registration."
+                }
+            },
+            {
+                "icon": "i-lucide-video",
+                "title": {
+                    "tr": "Ücretsiz Ön Görüşme",
+                    "en": "Free Preliminary Interview"
+                },
+                "description": {
+                    "tr": "Psikolog ve Diyetisyen görüşmelerinizde size en uygun uzmanlar arasından seçim yaptıktan sonra, uzmanınızı tanıyabilmeniz ve online destek süreciyle ilgili sorularınızı sorabilmeniz için 15 dakika ücretsiz görüntülü ön görüşme yapabilirsiniz. Sonrasında dilerseniz, yeni bir uzmanla tekrar 15 dakikalık ücretsiz görüntülü görüşme yapabilirsiniz.",
+                    "en": "After choosing from the most suitable experts for your Psychologist and Dietitian interviews, you can have a 15-minute free video preliminary interview to get to know your expert and ask your questions about the online support process. Afterwards, if you wish, you can have another 15-minute free video call with a new expert."
+                }
+            },
+            {
+                "icon": "i-lucide-book-open",
+                "title": {
+                    "tr": "Sürekli Destek",
+                    "en": "Continuous Support"
+                },
+                "description": {
+                    "tr": "Platformumuzu tercih eden uzmanların mesleki gelişimlerini desteklemek adına; eğitim, süpervizyon ve öğrenme olanaklarına erişimlerini kolaylaştırırız.",
+                    "en": "In order to support the professional development of the experts who prefer our platform; we facilitate their access to training, supervision, and learning opportunities."
+                }
+            },
+            {
+                "icon": "i-lucide-accessibility",
+                "title": {
+                    "tr": "Erişilebilirlik",
+                    "en": "Accessibility"
+                },
+                "description": {
+                    "tr": "WellCalm, psikolojik desteği ve diyet danışmanlığını herkes için erişilebilir kılma misyonuyla çalışır. Bu amaçla teknolojinin imkanlarından faydalanarak profesyonel online destek hizmetlerini dünyanın her yerinden ve uygun ücretlerle ulaşılabilir kılar. Psikolojik destek ve iyi beslenme danışmanlığının uzun vadeli sürdürülebilirliği için birden fazla seans içeren indirimli paketleri de inceleyebilirsiniz.",
+                    "en": "WellCalm works with the mission of making psychological support and diet counseling accessible to everyone. For this purpose, it makes professional online support services accessible from anywhere in the world and at affordable prices by utilizing the possibilities of technology. You can also review discounted packages containing multiple sessions for the long-term sustainability of psychological support and good nutrition counseling."
+                }
+            }
+        ]
+    },
+    "support_areas": {
+        "title": {
+            "tr": "Destek Alanlarımız",
+            "en": "Our Support Areas"
+        },
+        "description": {
+            "tr": "WellCalm üzerinden psikolojik, fiziksel ve psikiyatrik alanlarda destek alabileceğiniz bazı başlıklar ve çalışılan sorunlar şunlardır:",
+            "en": "Here are some topics and referenced issues for which you can receive support in psychological, physical, and psychiatric areas via WellCalm:"
+        },
+        "categories": [
+            {
+                "title": {
+                    "tr": "Online Psikolojik Destek",
+                    "en": "Online Psychological Support"
+                },
+                "items": [
+                    {
+                        "tr": "Kaygı",
+                        "en": "Anxiety"
+                    },
+                    {
+                        "tr": "Stres",
+                        "en": "Stress"
+                    },
+                    {
+                        "tr": "Mutsuzluk",
+                        "en": "Unhappiness"
+                    },
+                    {
+                        "tr": "İlişki sorunları",
+                        "en": "Relationship problems"
+                    },
+                    {
+                        "tr": "İş sorunları",
+                        "en": "Work problems"
+                    },
+                    {
+                        "tr": "Sosyal kaygı",
+                        "en": "Social anxiety"
+                    },
+                    {
+                        "tr": "Takıntılar",
+                        "en": "Obsessions"
+                    },
+                    {
+                        "tr": "Beden algısı",
+                        "en": "Body image"
+                    },
+                    {
+                        "tr": "Cinsellik sorunları",
+                        "en": "Sexuality problems"
+                    },
+                    {
+                        "tr": "Yas",
+                        "en": "Grief"
+                    },
+                    {
+                        "tr": "Fobiler",
+                        "en": "Phobias"
+                    },
+                    {
+                        "tr": "Öfke kontrolü",
+                        "en": "Anger management"
+                    }
+                ]
+            },
+            {
+                "title": {
+                    "tr": "Online Diyetisyen Desteği",
+                    "en": "Online Dietitian Support"
+                },
+                "items": [
+                    {
+                        "tr": "Kilo verme veya alma hedefleri",
+                        "en": "Weight loss or gain goals"
+                    },
+                    {
+                        "tr": "Duygusal yeme farkındalığı",
+                        "en": "Emotional eating awareness"
+                    },
+                    {
+                        "tr": "Sporcu beslenmesi",
+                        "en": "Sports nutrition"
+                    },
+                    {
+                        "tr": "Sindirim problemleri (IBS vb.)",
+                        "en": "Digestive problems (IBS etc.)"
+                    },
+                    {
+                        "tr": "Vegan/vejetaryen planlama",
+                        "en": "Vegan/vegetarian planning"
+                    },
+                    {
+                        "tr": "Diyabet, insülin direnci gibi sağlık koşullarına uygun beslenme",
+                        "en": "Nutrition suitable for health conditions such as diabetes, insulin resistance"
+                    }
+                ]
+            },
+            {
+                "title": {
+                    "tr": "Online Psikiyatri",
+                    "en": "Online Psychiatry"
+                },
+                "items": [
+                    {
+                        "tr": "Tanı koyma ve ilaç düzenlemesi",
+                        "en": "Diagnosis and medication regulation"
+                    },
+                    {
+                        "tr": "Depresyon, anksiyete bozuklukları",
+                        "en": "Depression, anxiety disorders"
+                    },
+                    {
+                        "tr": "Uyku sorunları",
+                        "en": "Sleep problems"
+                    },
+                    {
+                        "tr": "Duygudurum bozuklukları",
+                        "en": "Mood disorders"
+                    },
+                    {
+                        "tr": "Uzun süreli izlem ve değerlendirme",
+                        "en": "Long-term monitoring and evaluation"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,4 @@
+/Users/memtarhan/Developer/WellCalm/wellcalm-microservices/mail-service/src/main/java/com/wellcalm/mail/service/EmailService.java
+/Users/memtarhan/Developer/WellCalm/wellcalm-microservices/mail-service/src/main/java/com/wellcalm/mail/config/KafkaConsumerConfig.java
+/Users/memtarhan/Developer/WellCalm/wellcalm-microservices/mail-service/src/main/java/com/wellcalm/mail/MailServiceApplication.java
+/Users/memtarhan/Developer/WellCalm/wellcalm-microservices/mail-service/src/main/java/com/wellcalm/mail/service/EventConsumerService.java

@@ -1,0 +1,4 @@
+com/wellcalm/mail/service/EventConsumerService.class
+com/wellcalm/mail/config/KafkaConsumerConfig.class
+com/wellcalm/mail/MailServiceApplication.class
+com/wellcalm/mail/service/EmailService.class

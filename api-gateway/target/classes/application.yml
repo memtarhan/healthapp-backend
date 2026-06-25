@@ -1,0 +1,167 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      httpclient:
+        connect-timeout: 5000
+        response-timeout: 30s
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      globalcors:
+        add-to-simple-url-handler-mapping: true
+        cors-configurations:
+          '[/**]':
+            allowedOrigins:
+              - "http://localhost:3000"
+              - "http://127.0.0.1:3000"
+              - "https://wellcalm.app"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+              - PATCH
+            allowedHeaders:
+              - "*"
+            allowCredentials: true
+            maxAge: 3600
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
+      routes:
+        # Auth Service Routes
+        - id: auth-service
+          uri: ${AUTH_SERVICE_URL:http://localhost:8081}
+          predicates:
+            - Path=/api/auth/**
+
+        # Core Service Routes - Specializations
+        - id: core-service-specializations
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/specializations/**
+
+        # Core Service Routes - Matching Questions (public)
+        - id: core-service-matching-questions
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/matching-questions/**
+
+        # Core Service Routes - Experts
+        - id: core-service-experts
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/experts/**
+
+        # Core Service Routes - Files
+        - id: core-service-files
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/files/**
+
+        # Core Service Routes - Blogs
+        - id: core-service-blogs
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/blogs/**
+
+        # Core Service Routes - User
+        - id: core-service-user
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/user/**
+
+        # Core Service Routes - Psychologists
+        - id: core-service-psychologists
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/psychologists/**
+
+        # Core Service Routes - Appointments
+        - id: core-service-appointments
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/appointments/**
+
+        # Core Service Routes - Packages
+        - id: core-service-packages
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/packages/**
+
+        # Core Service Routes - Availability
+        - id: core-service-availability
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/availability/**
+
+        # Core Service Routes - Video
+        - id: core-service-video
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/video**/**
+
+        # Core Service Routes - Patients
+        - id: core-service-patients
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/patients/**
+
+        # Payment Service Routes
+        - id: payment-service
+          uri: ${PAYMENT_SERVICE_URL:http://localhost:8084}
+          predicates:
+            - Path=/api/payments/**
+
+        # Admin Service Routes
+        - id: admin-service
+          uri: ${ADMIN_SERVICE_URL:http://localhost:8083}
+          predicates:
+            - Path=/api/admin/**
+
+        # Core Service Routes - Chat REST
+        - id: core-service-chat
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/chat/**
+
+        # Core Service Routes - WebSocket (SockJS)
+        - id: core-service-websocket
+          uri: ${CORE_SERVICE_URL:http://localhost:8082}
+          predicates:
+            - Path=/ws/**
+
+        # Report Service Routes
+        - id: report-service
+          uri: ${REPORT_SERVICE_URL:http://localhost:8086}
+          predicates:
+            - Path=/api/reports/**
+
+        # CMS Service Routes
+        - id: cms-service
+          uri: ${CMS_SERVICE_URL:http://localhost:8087}
+          predicates:
+            - Path=/api/cms/**
+
+# Service Discovery (Simple - No Eureka needed for now)
+# Services will be configured with direct URLs in development
+
+logging:
+  level:
+    org.springframework.cloud.gateway: WARN
+    reactor.netty: WARN
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,gateway
+  endpoint:
+    health:
+      show-details: always

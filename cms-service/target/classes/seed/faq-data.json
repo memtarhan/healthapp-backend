@@ -1,0 +1,255 @@
+{
+    "pageTitle": {
+        "tr": "Sıkça Sorulan Sorular",
+        "en": "Frequently Asked Questions"
+    },
+    "pageDescription": {
+        "tr": "WellCalm hakkında merak ettiğiniz tüm soruların cevapları burada.",
+        "en": "Find answers to all your questions about WellCalm here."
+    },
+    "categories": [
+        {
+            "id": "general",
+            "title": {
+                "tr": "Genel",
+                "en": "General"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "question": {
+                        "tr": "WellCalm nedir?",
+                        "en": "What is WellCalm?"
+                    },
+                    "answer": {
+                        "tr": "WellCalm, online terapi ve danışmanlık hizmetleri sunan bir platformdur. Klinik psikologlar, psikolojik danışmanlar, diyetisyenler ve fizyoterapistlerle online görüşmeler yapabilirsiniz.",
+                        "en": "WellCalm is a platform offering online therapy and consultation services. You can have online consultations with clinical psychologists, psychological counselors, dietitians, and physiotherapists."
+                    }
+                },
+                {
+                    "id": 2,
+                    "question": {
+                        "tr": "WellCalm nasıl çalışır?",
+                        "en": "How does WellCalm work?"
+                    },
+                    "answer": {
+                        "tr": "Birkaç soruya cevap vererek size uygun uzmanları görürsünüz. İstediğiniz uzmanı seçip ücretsiz ön görüşme yapabilirsiniz. Ardından düzenli seanslarınıza başlayabilirsiniz.",
+                        "en": "By answering a few questions, you'll see experts that match you. You can choose the expert you want and have a free initial consultation. Then you can start your regular sessions."
+                    }
+                },
+                {
+                    "id": 3,
+                    "question": {
+                        "tr": "WellCalm'da hangi uzmanlar var?",
+                        "en": "What experts are available on WellCalm?"
+                    },
+                    "answer": {
+                        "tr": "Klinik psikologlar, psikolojik danışmanlar, diyetisyenler ve fizyoterapistler platformumuzda hizmet vermektedir.",
+                        "en": "Clinical psychologists, psychological counselors, dietitians, and physiotherapists serve on our platform."
+                    }
+                },
+                {
+                    "id": 4,
+                    "question": {
+                        "tr": "WellCalm mobil uygulaması var mı?",
+                        "en": "Is there a WellCalm mobile app?"
+                    },
+                    "answer": {
+                        "tr": "Evet, WellCalm iOS ve Android cihazlar için mobil uygulama sunmaktadır. App Store veya Google Play Store'dan ücretsiz indirebilirsiniz.",
+                        "en": "Yes, WellCalm offers mobile apps for iOS and Android devices. You can download it for free from the App Store or Google Play Store."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "pricing",
+            "title": {
+                "tr": "Ücretlendirme",
+                "en": "Pricing"
+            },
+            "items": [
+                {
+                    "id": 5,
+                    "question": {
+                        "tr": "WellCalm ücretli mi?",
+                        "en": "Is WellCalm paid?"
+                    },
+                    "answer": {
+                        "tr": "İlk ön görüşmeniz ücretsizdir. Ardından seçtiğiniz uzman ve seans paketine göre ücretlendirme yapılır.",
+                        "en": "Your first initial consultation is free. Then pricing is based on the expert you choose and the session package."
+                    }
+                },
+                {
+                    "id": 6,
+                    "question": {
+                        "tr": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+                        "en": "What payment methods do you accept?"
+                    },
+                    "answer": {
+                        "tr": "Kredi kartı, banka kartı ve havale/EFT ile ödeme yapabilirsiniz. Tüm ödemeler güvenli altyapımız üzerinden işlenmektedir.",
+                        "en": "You can pay by credit card, debit card, and bank transfer. All payments are processed through our secure infrastructure."
+                    }
+                },
+                {
+                    "id": 7,
+                    "question": {
+                        "tr": "Seans paketleri nasıl çalışır?",
+                        "en": "How do session packages work?"
+                    },
+                    "answer": {
+                        "tr": "Tekli seans veya 4, 8, 12 seanslık paketler satın alabilirsiniz. Paket alımlarında indirimli fiyatlar sunulmaktadır.",
+                        "en": "You can purchase single sessions or packages of 4, 8, or 12 sessions. Discounted prices are offered for package purchases."
+                    }
+                },
+                {
+                    "id": 8,
+                    "question": {
+                        "tr": "İade politikası nedir?",
+                        "en": "What is the refund policy?"
+                    },
+                    "answer": {
+                        "tr": "Kullanılmamış seanslar için tam iade yapılmaktadır. Detaylı bilgi için müşteri hizmetlerimizle iletişime geçebilirsiniz.",
+                        "en": "Full refunds are available for unused sessions. Please contact our customer service for detailed information."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "privacy",
+            "title": {
+                "tr": "Gizlilik ve Güvenlik",
+                "en": "Privacy & Security"
+            },
+            "items": [
+                {
+                    "id": 9,
+                    "question": {
+                        "tr": "WellCalm'da gizlilik nasıl sağlanır?",
+                        "en": "How is privacy ensured on WellCalm?"
+                    },
+                    "answer": {
+                        "tr": "Tüm görüşmeler şifreli ve güvenli bağlantılar üzerinden gerçekleşir. Kişisel bilgileriniz KVKK kapsamında korunmaktadır.",
+                        "en": "All consultations take place over encrypted and secure connections. Your personal information is protected under data protection regulations."
+                    }
+                },
+                {
+                    "id": 10,
+                    "question": {
+                        "tr": "Görüşmelerim kaydediliyor mu?",
+                        "en": "Are my consultations recorded?"
+                    },
+                    "answer": {
+                        "tr": "Hayır, görüşmeleriniz kaydedilmez. Tüm seanslar tamamen gizli tutulmaktadır.",
+                        "en": "No, your consultations are not recorded. All sessions are kept completely confidential."
+                    }
+                },
+                {
+                    "id": 11,
+                    "question": {
+                        "tr": "Verilerim kimlerle paylaşılır?",
+                        "en": "Who do you share my data with?"
+                    },
+                    "answer": {
+                        "tr": "Kişisel verileriniz yasal zorunluluklar dışında üçüncü şahıslarla paylaşılmaz. Detaylı bilgi için gizlilik politikamızı inceleyebilirsiniz.",
+                        "en": "Your personal data is not shared with third parties except for legal requirements. Please review our privacy policy for detailed information."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "sessions",
+            "title": {
+                "tr": "Seanslar",
+                "en": "Sessions"
+            },
+            "items": [
+                {
+                    "id": 12,
+                    "question": {
+                        "tr": "Bir seans ne kadar sürüyor?",
+                        "en": "How long is a session?"
+                    },
+                    "answer": {
+                        "tr": "Standart bir seans 50 dakika sürmektedir. İlk ön görüşme ise 15-20 dakika arasında sürer.",
+                        "en": "A standard session lasts 50 minutes. The initial consultation takes 15-20 minutes."
+                    }
+                },
+                {
+                    "id": 13,
+                    "question": {
+                        "tr": "Seanslarımı nasıl iptal edebilirim?",
+                        "en": "How can I cancel my sessions?"
+                    },
+                    "answer": {
+                        "tr": "Seanslarınızı 24 saat öncesine kadar ücretsiz iptal edebilirsiniz. Daha kısa sürede yapılan iptallerde seans hakkınız kullanılmış sayılır.",
+                        "en": "You can cancel your sessions free of charge up to 24 hours in advance. Cancellations made in a shorter time will count as a used session."
+                    }
+                },
+                {
+                    "id": 14,
+                    "question": {
+                        "tr": "Uzmanımı değiştirebilir miyim?",
+                        "en": "Can I change my expert?"
+                    },
+                    "answer": {
+                        "tr": "Evet, istediğiniz zaman farklı bir uzmanla çalışmaya başlayabilirsiniz. Kullanılmamış seanslarınız yeni uzmanınızla kullanılabilir.",
+                        "en": "Yes, you can start working with a different expert at any time. Your unused sessions can be used with your new expert."
+                    }
+                },
+                {
+                    "id": 15,
+                    "question": {
+                        "tr": "Görüşmeleri hangi cihazlardan yapabilirim?",
+                        "en": "What devices can I use for consultations?"
+                    },
+                    "answer": {
+                        "tr": "Bilgisayar, tablet veya akıllı telefon üzerinden web tarayıcısı ya da mobil uygulama aracılığıyla görüşme yapabilirsiniz.",
+                        "en": "You can have consultations through a web browser or mobile app on your computer, tablet, or smartphone."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "experts",
+            "title": {
+                "tr": "Uzmanlar",
+                "en": "Experts"
+            },
+            "items": [
+                {
+                    "id": 16,
+                    "question": {
+                        "tr": "Uzmanlar nasıl seçiliyor?",
+                        "en": "How are experts selected?"
+                    },
+                    "answer": {
+                        "tr": "Tüm uzmanlarımız lisanslı ve deneyimli profesyonellerdir. Kapsamlı bir değerlendirme sürecinden geçerek platformumuza kabul edilirler.",
+                        "en": "All our experts are licensed and experienced professionals. They are accepted to our platform after going through a comprehensive evaluation process."
+                    }
+                },
+                {
+                    "id": 17,
+                    "question": {
+                        "tr": "Uzmanların uzmanlık alanlarını görebilir miyim?",
+                        "en": "Can I see the experts' specializations?"
+                    },
+                    "answer": {
+                        "tr": "Evet, her uzmanın profil sayfasında eğitim bilgileri, uzmanlık alanları ve çalışma deneyimleri detaylı olarak yer almaktadır.",
+                        "en": "Yes, each expert's profile page contains detailed information about their education, specializations, and work experience."
+                    }
+                },
+                {
+                    "id": 18,
+                    "question": {
+                        "tr": "Uzman önerileri nasıl belirleniyor?",
+                        "en": "How are expert recommendations determined?"
+                    },
+                    "answer": {
+                        "tr": "Eşleştirme sorularına verdiğiniz cevaplara göre size en uygun uzmanlar önerilir. İhtiyaçlarınıza, tercihlerinize ve uygunluğunuza göre eşleştirme yapılır.",
+                        "en": "The most suitable experts are recommended based on your answers to the matching questions. Matching is done according to your needs, preferences, and availability."
+                    }
+                }
+            ]
+        }
+    ]
+}

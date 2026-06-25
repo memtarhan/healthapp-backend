@@ -1,0 +1,453 @@
+{
+    "hero": {
+        "title": {
+            "tr": "Size özel uzmanlar ile online görüşmeler yapın",
+            "en": "Have online consultations with experts tailored to you"
+        },
+        "description": {
+            "tr": "Klinik psikolog, diyetisyen ve çok daha fazla uzmandan destek alın. Sağlığınıza iyi gelecek içerikleri ve ek özellikleri keşfedin.",
+            "en": "Get support from clinical psychologists, dietitians and many more experts. Discover content and additional features that will benefit your health."
+        },
+        "ctaButton": {
+            "text": {
+                "tr": "Uzmanla eşleşin",
+                "en": "Match with an expert"
+            },
+            "link": "/auth/register"
+        },
+        "appStoreLink": "https://apps.apple.com/wellcalm",
+        "playStoreLink": "https://play.google.com/store/apps/wellcalm",
+        "rating": "4.7",
+        "reviewCount": "5k+",
+        "image": "/images/home/hero-main.png"
+    },
+    "services": [
+        {
+            "id": "mental-health",
+            "title": {
+                "tr": "Mental Sağlık",
+                "en": "Mental Health"
+            },
+            "image": "/images/services/mental-health.jpg",
+            "tags": [
+                {
+                    "tr": "Klinik psikolog",
+                    "en": "Clinical psychologist"
+                },
+                {
+                    "tr": "Psikoterapi",
+                    "en": "Psychotherapy"
+                },
+                {
+                    "tr": "Çift terapisi",
+                    "en": "Couples therapy"
+                },
+                {
+                    "tr": "Meditasyon",
+                    "en": "Meditation"
+                },
+                {
+                    "tr": "Kaygı",
+                    "en": "Anxiety"
+                },
+                {
+                    "tr": "Stres",
+                    "en": "Stress"
+                }
+            ],
+            "color": "#E8F5E9"
+        },
+        {
+            "id": "nutrition",
+            "title": {
+                "tr": "Beslenme",
+                "en": "Nutrition"
+            },
+            "image": "/images/services/nutrition.jpg",
+            "tags": [
+                {
+                    "tr": "Diyetisyen",
+                    "en": "Dietitian"
+                },
+                {
+                    "tr": "Kilo verme",
+                    "en": "Weight loss"
+                },
+                {
+                    "tr": "Emzirme danışmanı",
+                    "en": "Lactation consultant"
+                },
+                {
+                    "tr": "Sağlıklı tarifler",
+                    "en": "Healthy recipes"
+                },
+                {
+                    "tr": "Ölçümler",
+                    "en": "Measurements"
+                }
+            ],
+            "color": "#FFF8E1"
+        },
+        {
+            "id": "physical-health",
+            "title": {
+                "tr": "Fiziksel Sağlık",
+                "en": "Physical Health"
+            },
+            "image": "/images/services/physical-health.jpg",
+            "tags": [
+                {
+                    "tr": "Yürüyüş yarışması",
+                    "en": "Walking challenge"
+                },
+                {
+                    "tr": "Yoga",
+                    "en": "Yoga"
+                },
+                {
+                    "tr": "Kişisel antrenör",
+                    "en": "Personal trainer"
+                },
+                {
+                    "tr": "Pilates",
+                    "en": "Pilates"
+                },
+                {
+                    "tr": "Fonksiyonel antrenman",
+                    "en": "Functional training"
+                }
+            ],
+            "color": "#E3F2FD"
+        }
+    ],
+    "howItWorks": {
+        "title": {
+            "tr": "Nasıl Çalışır",
+            "en": "How It Works"
+        },
+        "description": {
+            "tr": "Doğru uzmanı bulmaktan kolay randevu almaya kadar, WellCalm size kişiselleştirilmiş destek sunarak işleri kolaylaştırır.",
+            "en": "From finding the right expert to easy scheduling, WellCalm makes it easier by giving you access to personalized support."
+        },
+        "steps": [
+            {
+                "number": 1,
+                "title": {
+                    "tr": "Kendinizi anlatın",
+                    "en": "Tell us about yourself"
+                },
+                "description": {
+                    "tr": "Birkaç soruya cevap verin",
+                    "en": "Answer a few questions"
+                },
+                "icon": "i-lucide-clipboard-list"
+            },
+            {
+                "number": 2,
+                "title": {
+                    "tr": "Uzman önerilerinizi görün",
+                    "en": "View your expert recommendations"
+                },
+                "description": {
+                    "tr": "Size uygun uzmanları görün",
+                    "en": "See experts that match you"
+                },
+                "icon": "i-lucide-users"
+            },
+            {
+                "number": 3,
+                "title": {
+                    "tr": "Uzmanınızı seçin",
+                    "en": "Choose your expert"
+                },
+                "description": {
+                    "tr": "İstediğiniz uzmanla eşleşin",
+                    "en": "Match with the expert you want"
+                },
+                "icon": "i-lucide-user-check"
+            },
+            {
+                "number": 4,
+                "title": {
+                    "tr": "Ücretsiz ön görüşme yapın",
+                    "en": "Have a free consultation"
+                },
+                "description": {
+                    "tr": "İlk görüşmeniz ücretsiz!",
+                    "en": "Your first consultation is free!"
+                },
+                "icon": "i-lucide-video"
+            }
+        ]
+    },
+    "partners": {
+        "title": {
+            "tr": "İş Ortaklarımız",
+            "en": "Our Partners"
+        },
+        "logos": [
+            {
+                "name": "Partner 1",
+                "image": "/images/partners/partner1.svg"
+            },
+            {
+                "name": "Partner 2",
+                "image": "/images/partners/partner2.svg"
+            },
+            {
+                "name": "Partner 3",
+                "image": "/images/partners/partner3.svg"
+            },
+            {
+                "name": "Partner 4",
+                "image": "/images/partners/partner4.svg"
+            },
+            {
+                "name": "Partner 5",
+                "image": "/images/partners/partner5.svg"
+            }
+        ]
+    },
+    "contentLibrary": {
+        "title": {
+            "tr": "İçerik Kütüphanesi",
+            "en": "Content Library"
+        },
+        "blogs": [
+            {
+                "id": "mental-health",
+                "title": {
+                    "tr": "Mental Sağlık",
+                    "en": "Mental Health"
+                },
+                "description": {
+                    "tr": "Zihinsel refahınız için uzman makaleleri",
+                    "en": "Expert articles for your mental wellbeing"
+                },
+                "image": "/images/services/mental-health.jpg",
+                "link": "/mental-health/blog",
+                "color": "from-blue-400/80 to-indigo-600/80"
+            },
+            {
+                "id": "physical-health",
+                "title": {
+                    "tr": "Fiziksel Sağlık",
+                    "en": "Physical Health"
+                },
+                "description": {
+                    "tr": "Daha güçlü bir beden için rehberler",
+                    "en": "Guides for a stronger body"
+                },
+                "image": "/images/services/physical-health.jpg",
+                "link": "/physical-health/blog",
+                "color": "from-orange-400/80 to-red-600/80"
+            },
+            {
+                "id": "nutrition",
+                "title": {
+                    "tr": "Beslenme",
+                    "en": "Nutrition"
+                },
+                "description": {
+                    "tr": "Sağlıklı yaşam için beslenme ipuçları",
+                    "en": "Nutrition tips for a healthy life"
+                },
+                "image": "/images/services/nutrition.jpg",
+                "link": "/nutrition/blog",
+                "color": "from-emerald-400/80 to-teal-600/80"
+            }
+        ],
+        "videos": [
+            {
+                "id": "mental-video",
+                "title": {
+                    "tr": "WellCalm ile Mental Sağlık",
+                    "en": "Mental Health with WellCalm"
+                },
+                "thumbnail": "/images/home/feature-therapy.jpg",
+                "sourceType": "vimeo",
+                "source": "1172819475",
+                "duration": "2:30"
+            },
+            {
+                "id": "physical-video",
+                "title": {
+                    "tr": "WellCalm ile Fiziksel Sağlık",
+                    "en": "Physical Health with WellCalm"
+                },
+                "thumbnail": "/images/home/feature-physical.jpg",
+                "sourceType": "vimeo",
+                "source": "1172819475",
+                "duration": "3:15"
+            },
+            {
+                "id": "nutrition-video",
+                "title": {
+                    "tr": "WellCalm ile Beslenme",
+                    "en": "Nutrition with WellCalm"
+                },
+                "thumbnail": "/images/home/feature-nutrition.jpg",
+                "sourceType": "vimeo",
+                "source": "1172819475",
+                "duration": "1:45"
+            }
+        ]
+    },
+    "testimonials": {
+        "title": {
+            "tr": "Kullanıcılarımız daha mutlu ve sağlıklı yaşıyor",
+            "en": "Our users are living happier and healthier lives"
+        },
+        "description": {
+            "tr": "WellCalm ile hayatını değiştiren binlerce kullanıcımızdan sadece birkaçı.",
+            "en": "Just a few of our thousands of users who have changed their lives with WellCalm."
+        },
+        "items": [
+            {
+                "id": 1,
+                "rating": 5,
+                "text": {
+                    "tr": "Yeni terapistimle çalışmak başıma gelen en iyi şey. Beni dinledi ve dengeli bir ruh haline kavuşmama yardımcı oldu.",
+                    "en": "Working with my new therapist is the best thing that happened to me. She listened and helped me get back to a balanced state of mind."
+                },
+                "user": "Ayşe Y.",
+                "location": "İstanbul"
+            },
+            {
+                "id": 2,
+                "rating": 5,
+                "text": {
+                    "tr": "Danışmanım her zaman beni dinliyor, anlıyor ve değerli hissettiriyor.",
+                    "en": "My provider always makes me feel so seen, heard, and understood."
+                },
+                "user": "Mehmet K.",
+                "location": "Ankara"
+            },
+            {
+                "id": 3,
+                "rating": 5,
+                "text": {
+                    "tr": "Terapistim ve WellCalm'ın yardımıyla hayatımda yaptığım değişiklikler sayesinde şimdi çok daha iyi bir yerdeyim.",
+                    "en": "I'm in a much better place now thanks to implementing life changes that my therapist and WellCalm helped me with."
+                },
+                "user": "Selin B.",
+                "location": "İzmir"
+            }
+        ]
+    },
+    "faq": {
+        "title": {
+            "tr": "Sıkça Sorulan Sorular",
+            "en": "Frequently Asked Questions"
+        },
+        "items": [
+            {
+                "id": 1,
+                "question": {
+                    "tr": "WellCalm nedir?",
+                    "en": "What is WellCalm?"
+                },
+                "answer": {
+                    "tr": "WellCalm, online terapi ve danışmanlık hizmetleri sunan bir platformdur. Klinik psikologlar, psikolojik danışmanlar, diyetisyenler ve fizyoterapistlerle online görüşmeler yapabilirsiniz.",
+                    "en": "WellCalm is a platform offering online therapy and consultation services. You can have online consultations with clinical psychologists, psychological counselors, dietitians, and physiotherapists."
+                }
+            },
+            {
+                "id": 2,
+                "question": {
+                    "tr": "WellCalm nasıl çalışır?",
+                    "en": "How does WellCalm work?"
+                },
+                "answer": {
+                    "tr": "Birkaç soruya cevap vererek size uygun uzmanları görürsünüz. İstediğiniz uzmanı seçip ücretsiz ön görüşme yapabilirsiniz. Ardından düzenli seanslarınıza başlayabilirsiniz.",
+                    "en": "By answering a few questions, you'll see experts that match you. You can choose the expert you want and have a free initial consultation. Then you can start your regular sessions."
+                }
+            },
+            {
+                "id": 3,
+                "question": {
+                    "tr": "WellCalm'da hangi uzmanlar var?",
+                    "en": "What experts are available on WellCalm?"
+                },
+                "answer": {
+                    "tr": "Klinik psikologlar, psikolojik danışmanlar, diyetisyener ve fizyoterapistler platformumuzda hizmet vermektedir.",
+                    "en": "Clinical psychologists, psychological counselors, dietitians, and physiotherapists serve on our platform."
+                }
+            },
+            {
+                "id": 4,
+                "question": {
+                    "tr": "WellCalm'da gizlilik nasıl sağlanır?",
+                    "en": "How is privacy ensured on WellCalm?"
+                },
+                "answer": {
+                    "tr": "Tüm görüşmeler şifreli ve güvenli bağlantılar üzerinden gerçekleşir. Kişisel bilgileriniz KVKK kapsamında korunmaktadır.",
+                    "en": "All consultations take place over encrypted and secure connections. Your personal information is protected under data protection regulations."
+                }
+            },
+            {
+                "id": 5,
+                "question": {
+                    "tr": "WellCalm ücretli mi?",
+                    "en": "Is WellCalm paid?"
+                },
+                "answer": {
+                    "tr": "İlk ön görüşmeniz ücretsizdir. Ardından seçtiğiniz uzman ve seans paketine göre ücretlendirme yapılır.",
+                    "en": "Your first initial consultation is free. Then pricing is based on the expert you choose and the session package."
+                }
+            }
+        ],
+        "viewAllLink": "/faq"
+    },
+    "exploreWellCalm": {
+        "title": {
+            "tr": "WellCalm'da Neler Var?",
+            "en": "What's in WellCalm?"
+        },
+        "description": {
+            "tr": "Sağlıklı yaşam yolculuğunuzda size rehberlik edecek tüm özellikler tek bir platformda. Uzman desteğinden içerik kütüphanesine, ihtiyacınız olan her şey burada.",
+            "en": "All the features to guide you on your wellness journey in one platform. From expert support to our content library, everything you need is here."
+        },
+        "items": [
+            {
+                "id": 1,
+                "title": {
+                    "tr": "Mental sağlık",
+                    "en": "Mental health"
+                },
+                "description": {
+                    "tr": "Alanında uzman klinik psikologlarla dilediğiniz yerden, güvenli ve gizli görüşmeler gerçekleştirin.",
+                    "en": "Conduct secure and confidential consultations with expert clinical psychologists from anywhere."
+                },
+                "image": "/images/home/feature-therapy.jpg",
+                "link": "/mental-health"
+            },
+            {
+                "id": 2,
+                "title": {
+                    "tr": "Beslenme",
+                    "en": "Nutrition"
+                },
+                "description": {
+                    "tr": "Size özel beslenme planları ve uzman diyetisyen takibiyle sağlıklı beslenme alışkanlıkları kazanın.",
+                    "en": "Gain healthy eating habits with personalized nutrition plans and expert dietitian follow-up."
+                },
+                "image": "/images/home/feature-nutrition.jpg",
+                "link": "/nutrition"
+            },
+            {
+                "id": 3,
+                "title": {
+                    "tr": "Fiziksel sağlık",
+                    "en": "Physical health"
+                },
+                "description": {
+                    "tr": "Fizyoterapistler, yoga ve pilates eğitmenleriyle vücudunuzu güçlendirin ve esnekliğinizi artırın.",
+                    "en": "Strengthen your body and increase your flexibility with physiotherapists, yoga, and pilates instructors."
+                },
+                "image": "/images/home/feature-physical.jpg",
+                "link": "/physical-health"
+            }
+        ]
+    }
+}

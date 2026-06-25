@@ -1,0 +1,433 @@
+services:
+  # ============================================
+  # Infrastructure Services
+  # ============================================
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: wellcalm-postgres
+    environment:
+      POSTGRES_DB: wellcalm
+      POSTGRES_USER: wellcalm_user
+      POSTGRES_PASSWORD: wellcalm_pass
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U wellcalm_user -d wellcalm" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Zookeeper (Required for Kafka)
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: wellcalm-zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+      KAFKA_HEAP_OPTS: "-Xmx64m -Xms32m"
+    ports:
+      - "2181:2181"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "nc", "-z", "localhost", "2181" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Kafka Message Bus
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: wellcalm-kafka
+    depends_on:
+      zookeeper:
+        condition: service_healthy
+    ports:
+      - "9092:9092"
+      - "9093:9093"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9093,PLAINTEXT_HOST://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: 'true'
+      KAFKA_HEAP_OPTS: "-Xmx256m -Xms128m"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD-SHELL", "kafka-broker-api-versions --bootstrap-server localhost:9092 || exit 1" ]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+    restart: unless-stopped
+
+  # Mailpit (SMTP server + Web UI for email testing)
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: wellcalm-mailpit
+    ports:
+      - "8025:8025" # Web UI: http://host:8025
+      - "1025:1025" # SMTP
+    networks:
+      - wellcalm-network
+    restart: unless-stopped
+
+  # ============================================
+  # Application Services
+  # ============================================
+
+  # Auth Service
+  auth-service:
+    build:
+      context: ./auth-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-auth-service
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/wellcalm
+      SPRING_DATASOURCE_USERNAME: wellcalm_user
+      SPRING_DATASOURCE_PASSWORD: wellcalm_pass
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      JWT_SECRET: wellcalm-secret-key-change-in-production-min-256-bits-long
+      JAVA_TOOL_OPTIONS: "-Xmx160m -Xms64m -XX:MaxMetaspaceSize=96m -XX:+UseSerialGC"
+    mem_limit: 280m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8081/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # Core Service
+  core-service:
+    build:
+      context: ./core-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-core-service
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+      auth-service:
+        condition: service_healthy
+    ports:
+      - "8082:8082"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/wellcalm
+      SPRING_DATASOURCE_USERNAME: wellcalm_user
+      SPRING_DATASOURCE_PASSWORD: wellcalm_pass
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      JWT_SECRET: wellcalm-secret-key-change-in-production-min-256-bits-long
+      JAVA_TOOL_OPTIONS: "-Xmx200m -Xms80m -XX:MaxMetaspaceSize=128m -XX:+UseSerialGC"
+    mem_limit: 400m
+    volumes:
+      - ./wellcalm-uploads:/app/uploads
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8082/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # Admin Service
+  admin-service:
+    build:
+      context: ./admin-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-admin-service
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    ports:
+      - "8083:8083"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/wellcalm
+      SPRING_DATASOURCE_USERNAME: wellcalm_user
+      SPRING_DATASOURCE_PASSWORD: wellcalm_pass
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      JWT_SECRET: wellcalm-secret-key-change-in-production-min-256-bits-long
+      JAVA_TOOL_OPTIONS: "-Xmx160m -Xms64m -XX:MaxMetaspaceSize=96m -XX:+UseSerialGC"
+    mem_limit: 280m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8083/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # Payment Service
+  payment-service:
+    build:
+      context: ./payment-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-payment-service
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    ports:
+      - "8084:8084"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/wellcalm
+      SPRING_DATASOURCE_USERNAME: wellcalm_user
+      SPRING_DATASOURCE_PASSWORD: wellcalm_pass
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      JWT_SECRET: wellcalm-secret-key-change-in-production-min-256-bits-long
+      PAYTR_TEST_MODE: "true"
+      JAVA_TOOL_OPTIONS: "-Xmx110m -Xms48m -XX:MaxMetaspaceSize=96m -XX:+UseSerialGC"
+    mem_limit: 220m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8084/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # Mail Service
+  mail-service:
+    build:
+      context: ./mail-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-mail-service
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    ports:
+      - "8085:8085"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      MAIL_HOST: mailpit
+      MAIL_PORT: 1025
+      MAIL_FROM: noreply@wellcalm.com
+      APP_BASE_URL: https://wellcalm.com
+      JAVA_TOOL_OPTIONS: "-Xmx96m -Xms48m -XX:MaxMetaspaceSize=80m -XX:+UseSerialGC"
+    mem_limit: 180m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8085/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # Report Service
+  report-service:
+    build:
+      context: ./report-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-report-service
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    ports:
+      - "8086:8086"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/wellcalm
+      SPRING_DATASOURCE_USERNAME: wellcalm_user
+      SPRING_DATASOURCE_PASSWORD: wellcalm_pass
+      SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      JWT_SECRET: wellcalm-secret-key-change-in-production-min-256-bits-long
+      JAVA_TOOL_OPTIONS: "-Xmx110m -Xms48m -XX:MaxMetaspaceSize=96m -XX:+UseSerialGC"
+    mem_limit: 220m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8086/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # CMS Service
+  cms-service:
+    build:
+      context: ./cms-service
+      dockerfile: Dockerfile
+    container_name: wellcalm-cms-service
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8087:8087"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/wellcalm
+      SPRING_DATASOURCE_USERNAME: wellcalm_user
+      SPRING_DATASOURCE_PASSWORD: wellcalm_pass
+      JWT_SECRET: wellcalm-secret-key-change-in-production-min-256-bits-long
+      JAVA_TOOL_OPTIONS: "-Xmx110m -Xms48m -XX:MaxMetaspaceSize=96m -XX:+UseSerialGC"
+    mem_limit: 220m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8087/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # API Gateway
+  api-gateway:
+    build:
+      context: ./api-gateway
+      dockerfile: Dockerfile
+    container_name: wellcalm-api-gateway
+    depends_on:
+      auth-service:
+        condition: service_healthy
+      core-service:
+        condition: service_healthy
+      admin-service:
+        condition: service_healthy
+      payment-service:
+        condition: service_healthy
+      cms-service:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      AUTH_SERVICE_URL: http://auth-service:8081
+      CORE_SERVICE_URL: http://core-service:8082
+      CORE_SERVICE_WS_URL: http://core-service:8082
+      ADMIN_SERVICE_URL: http://admin-service:8083
+      PAYMENT_SERVICE_URL: http://payment-service:8084
+      REPORT_SERVICE_URL: http://report-service:8086
+      CMS_SERVICE_URL: http://cms-service:8087
+      JAVA_TOOL_OPTIONS: "-Xmx180m -Xms64m -XX:MaxMetaspaceSize=96m -XX:+UseSerialGC"
+    mem_limit: 320m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "3"
+    networks:
+      - wellcalm-network
+    healthcheck:
+      test: [ "CMD", "wget", "-q", "--spider", "http://localhost:8080/actuator/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: unless-stopped
+
+  # Web Application
+  web-app:
+    image: wellcalm-web-app:latest
+    container_name: wellcalm-web-app
+    ports:
+      - "3000:3000"
+    environment:
+      - API_TARGET=http://api-gateway:8080
+      - NUXT_PUBLIC_API_BASE=/api
+      - NUXT_PUBLIC_WS_BASE=http://159.253.36.253:8080/ws
+      - NUXT_PUBLIC_PEER_HOST=wellcalm.app
+      - NUXT_PUBLIC_PEER_PORT=443
+      - NUXT_PUBLIC_PEER_SECURE=true
+      - NODE_ENV=production
+      - NODE_OPTIONS=--max-old-space-size=80
+    depends_on:
+      api-gateway:
+        condition: service_healthy
+    networks:
+      - wellcalm-network
+    restart: unless-stopped
+
+  # Coturn Server for WebRTC STUN/TURN
+  coturn:
+    image: coturn/coturn:latest
+    container_name: wellcalm-coturn
+    ports:
+      - "3478:3478/tcp"
+      - "3478:3478/udp"
+      - "50000-50100:50000-50100/udp"
+    command: >-
+      --log-file=stdout --listening-port=3478 --min-port=50000 --max-port=50100 --realm=wellcalm.app --user=wellcalm_user:wellcalm_secure_password --lt-cred-mech
+    restart: unless-stopped
+
+networks:
+  wellcalm-network:
+    driver: bridge
+
+volumes:
+  postgres_data:

@@ -1,0 +1,396 @@
+{
+    "seo": {
+        "title": {
+            "tr": "Fiziksel Sağlık Rehberi | WellCalm",
+            "en": "Physical Health Guide | WellCalm"
+        },
+        "description": {
+            "tr": "Vücudunuzu özenle besleyin. Uzman eşliğinde kişiselleştirilmiş fiziksel sağlık desteği.",
+            "en": "Nourish your body with care. Personalized physical health support with experts."
+        }
+    },
+    "hero": {
+        "badge": {
+            "tr": "BÜTÜNSEL FİZİKSEL ESENLİK",
+            "en": "HOLISTIC PHYSICAL WELLBEING"
+        },
+        "title": {
+            "tr": "Vücudunuzu Özenle Besleyin",
+            "en": "Nourish Your Body With Care"
+        },
+        "titleHighlight": {
+            "tr": "Özenle",
+            "en": "With Care"
+        },
+        "description": {
+            "tr": "Uzman eşliğinde kişiselleştirilmiş fiziksel sağlık desteği. Wellcalm'ın dijital bakım çözümleriyle güçlenin, hareket kabiliyetinizi artırın ve daha hızlı iyileşin.",
+            "en": "Personalized physical health support with experts. Strengthen with Wellcalm's digital care solutions, increase your mobility, and recover faster."
+        },
+        "primaryAction": {
+            "tr": "Online Fiziksel Sağlık Danışmanlığı",
+            "en": "Online Physical Health Counseling"
+        },
+        "primaryActionLink": "/auth/register",
+        "secondaryAction": {
+            "tr": "Programları Keşfet",
+            "en": "Explore Programs"
+        },
+        "secondaryActionLink": "/experts",
+        "floatingCard": {
+            "title": {
+                "tr": "Aktif Yaşam",
+                "en": "Active Living"
+            },
+            "subtitle": {
+                "tr": "Uzman rehberliğinde gelişim",
+                "en": "Expert-guided progress"
+            }
+        },
+        "image": "/images/physical-health-hero.png"
+    },
+    "supportAreas": {
+        "title": {
+            "tr": "Bütünsel Fiziksel Çözümler",
+            "en": "Holistic Physical Solutions"
+        },
+        "description": {
+            "tr": "Vücudunuzu en iyi formunda tutmak için tasarlanmış hizmet yelpazemizi keşfedin.",
+            "en": "Explore our range of services designed to keep your body in its best form."
+        },
+        "items": [
+            {
+                "id": "rehab",
+                "icon": "i-lucide-dumbbell",
+                "title": {
+                    "tr": "Sakatlık Rehabilitasyonu",
+                    "en": "Injury Rehabilitation"
+                },
+                "shortDescription": {
+                    "tr": "Günlük aktivitelerinize güvenle dönmenize yardımcı olacak kanıta dayalı iyileşme planları.",
+                    "en": "Evidence-based recovery plans to help you return to your daily activities safely."
+                },
+                "longDescription": {
+                    "tr": "Sakatlık sonrası iyileşme süreci sabır ve doğru yönlendirme gerektirir. Uzmanlarımız, ortopedik sakatlıklar, ameliyat sonrası rehabilitasyon ve spor yaralanmaları konusunda kişiye özel protokoller hazırlar. Hareket analizi ve aşamalı yükleme prensipleriyle, yaralanma öncesi performansınıza güvenle dönmenizi sağlıyoruz.",
+                    "en": "The recovery process after an injury requires patience and correct guidance. Our experts prepare personalized protocols for orthopedic injuries, post-surgical rehabilitation, and sports injuries. With movement analysis and progressive loading principles, we ensure you return to your pre-injury performance safely."
+                }
+            },
+            {
+                "id": "mobility",
+                "icon": "i-lucide-move",
+                "title": {
+                    "tr": "Mobilite ve Akış",
+                    "en": "Mobility and Flow"
+                },
+                "shortDescription": {
+                    "tr": "Özel hareket terapisi ile hareket aralığınızı ve eklem sağlığınızı geliştirin.",
+                    "en": "Improve your range of motion and joint health with specialized movement therapy."
+                },
+                "longDescription": {
+                    "tr": "Mobilite, sadece esneklik değil, hareket açıklığı üzerindeki kontroldür. Mobilite ve akış seanslarımızda, eklem sağlığını korumaya, doku kalitesini artırmaya ve vücudunuzun daha akıcı hareket etmesini sağlamaya odaklanıyoruz. Modern yaşamın getirdiği kısıtlılıkları aşarak vücudunuzun doğal hareket potansiyelini keşfedin.",
+                    "en": "Mobility is not just flexibility, but control over range of motion. In our mobility and flow sessions, we focus on protecting joint health, improving tissue quality, and ensuring your body moves more fluidly. Discover your body's natural movement potential by overcoming the restrictions brought by modern life."
+                }
+            },
+            {
+                "id": "chronic-pain",
+                "icon": "i-lucide-shield-alert",
+                "title": {
+                    "tr": "Kronik Ağrı Desteği",
+                    "en": "Chronic Pain Support"
+                },
+                "shortDescription": {
+                    "tr": "Sürekli fiziksel rahatsızlıklar için hedeflenmiş rahatlatma ve yönetim stratejileri.",
+                    "en": "Targeted relief and management strategies for persistent physical discomfort."
+                },
+                "longDescription": {
+                    "tr": "Kronik ağrı, sadece fiziksel bir sorun değil, yaşam kalitesini etkileyen karmaşık bir durumdur. Bel-boyun ağrıları, fibromiyalji veya tekrarlayan zorlanmalar için biyopsikososyal bir yaklaşım benimsiyoruz. Ağrı eğitimi, düzeltici egzersizler ve yaşam tarzı modifikasyonları ile ağrı döngüsünü kırmanıza yardımcı oluyoruz.",
+                    "en": "Chronic pain is not just a physical problem, but a complex condition that affects quality of life. We adopt a biopsychosocial approach for back-neck pain, fibromyalgia, or repetitive strains. We help you break the pain cycle with pain education, corrective exercises, and lifestyle modifications."
+                }
+            },
+            {
+                "id": "strength",
+                "icon": "i-lucide-dumbbell",
+                "title": {
+                    "tr": "Güç Geliştirme",
+                    "en": "Strength Building"
+                },
+                "shortDescription": {
+                    "tr": "Mevcut kondisyon seviyenize ve hedeflerinize göre uyarlanmış fonksiyonel eğitimler.",
+                    "en": "Functional training adapted to your current fitness level and goals."
+                },
+                "longDescription": {
+                    "tr": "Güçlü bir vücut, dayanıklı bir yaşamın temelidir. Fonksiyonel güç geliştirme programlarımızda, sadece kas kütlesini değil, günlük yaşamdaki hareketlerin verimliliğini artırmayı hedefliyoruz. Kemik yoğunluğunu korumak, metabolizmayı hızlandırmak ve sakatlıklara karşı direnç kazanmak için bilimsel temelli antrenman planları sunuyoruz.",
+                    "en": "A strong body is the foundation of a resilient life. In our functional strength building programs, we aim to increase not only muscle mass but also the efficiency of movements in daily life. We offer science-based training plans to protect bone density, accelerate metabolism, and gain resistance against injuries."
+                }
+            },
+            {
+                "id": "posture",
+                "icon": "i-lucide-layout",
+                "title": {
+                    "tr": "Duruş ve Ergonomi",
+                    "en": "Posture and Ergonomics"
+                },
+                "shortDescription": {
+                    "tr": "Modern çalışma ortamı için önleyici duruş değerlendirmeleri ve düzeltmeleri.",
+                    "en": "Preventive posture assessments and corrections for the modern work environment."
+                },
+                "longDescription": {
+                    "tr": "Masa başı çalışma ve dijital cihaz kullanımı, vücut dizilimimizi sürekli zorlar. Duruş ve ergonomi seanslarımızda, çalışma alanınızı optimize etmeyi, yanlış yüklenmeleri belirlemeyi ve vücudunuzun hizasını geri kazandıracak spesifik egzersizleri öğrenmenizi sağlıyoruz. Daha dik, daha rahat ve daha enerjik bir duruş için profesyonel rehberlik alın.",
+                    "en": "Desk-based work and the use of digital devices constantly strain our body alignment. In our posture and ergonomics sessions, we ensure you optimize your workspace, identify incorrect loadings, and learn specific exercises that will restore your body's alignment. Get professional guidance for a more upright, comfortable, and energetic posture."
+                }
+            },
+            {
+                "id": "active-aging",
+                "icon": "i-lucide-user",
+                "title": {
+                    "tr": "Aktif Yaşlanma",
+                    "en": "Active Aging"
+                },
+                "shortDescription": {
+                    "tr": "Nazik ve etkili fiziksel bakım yoluyla bağımsızlığı ve canlılığı koruma.",
+                    "en": "Maintaining independence and vitality through gentle and effective physical care."
+                },
+                "longDescription": {
+                    "tr": "Yaş almak, hareket özgürlüğünden ödün vermek anlamına gelmez. Aktif yaşlanma programlarımız, mobiliteyi korumak, dengeyi geliştirmek ve kas erimesini önlemek için tasarlanmıştır. Yaşınıza ve fiziksel durumunuza uygun, güvenli ve etkili hareket yaklaşımlarıyla uzun yıllar aktif ve bağımsız kalmanıza destek oluyoruz.",
+                    "en": "Aging does not mean sacrificing freedom of movement. Our active aging programs are designed to maintain mobility, improve balance, and prevent muscle loss. We support you in staying active and independent for many years with safe and effective movement approaches appropriate for your age and physical condition."
+                }
+            }
+        ]
+    },
+    "howItWorks": {
+        "title": {
+            "tr": "Nasıl Çalışır?",
+            "en": "How It Works?"
+        },
+        "steps": [
+            {
+                "number": 1,
+                "title": {
+                    "tr": "Danışmanlık",
+                    "en": "Consultation"
+                },
+                "description": {
+                    "tr": "Fiziksel sağlık geçmişinizi değerlendirmek için uzmanımızla tanışın.",
+                    "en": "Meet our expert to evaluate your physical health history."
+                }
+            },
+            {
+                "number": 2,
+                "title": {
+                    "tr": "Analiz",
+                    "en": "Analysis"
+                },
+                "description": {
+                    "tr": "Geliştirilmesi gereken alanları belirlemek için fonksiyonel hareket taraması.",
+                    "en": "Functional movement screening to identify areas for improvement."
+                }
+            },
+            {
+                "number": 3,
+                "title": {
+                    "tr": "Uygulama",
+                    "en": "Implementation"
+                },
+                "description": {
+                    "tr": "Rehberli soyut eğitim videoları ile size özel programınızı takip edin.",
+                    "en": "Follow your personalized program with guided abstract training videos."
+                }
+            },
+            {
+                "number": 4,
+                "title": {
+                    "tr": "Gelişim",
+                    "en": "Progress"
+                },
+                "description": {
+                    "tr": "Sürdürülebilir fiziksel sağlık ve uzun vadeli zindelik elde edin.",
+                    "en": "Achieve sustainable physical health and long-term wellness."
+                }
+            }
+        ]
+    },
+    "resources": {
+        "title": {
+            "tr": "Görsel Hareket Kütüphanesi",
+            "en": "Visual Movement Library"
+        },
+        "items": [
+            {
+                "id": 1,
+                "vimeoId": "placeholder_vimeo_1",
+                "title": {
+                    "tr": "Merkez Bölge Akışına Giriş",
+                    "en": "Introduction to Core Flow"
+                },
+                "subtitle": {
+                    "tr": "Başlangıç Seviyesi",
+                    "en": "Beginner Level"
+                },
+                "image": "/images/resource-core.png"
+            }
+        ]
+    },
+    "perspectives": {
+        "title": {
+            "tr": "Fiziksel Bilgiler",
+            "en": "Physical Information"
+        },
+        "items": [
+            {
+                "id": 1,
+                "blogId": "blog_placeholder_1",
+                "category": {
+                    "tr": "EĞİTİM",
+                    "en": "EDUCATION"
+                },
+                "title": {
+                    "tr": "Nazik hareketlerin, statik dinlenmeye kıyasla iyileşmeyi nasıl hızlandırdığını...",
+                    "en": "How gentle movements accelerate healing compared to static rest..."
+                },
+                "description": {
+                    "tr": "6 dk okuma • Sağlık Blogu",
+                    "en": "6 min read • Health Blog"
+                }
+            },
+            {
+                "id": 2,
+                "blogId": "blog_placeholder_2",
+                "title": {
+                    "tr": "5 Dakikada 'Telefon Boynu' ile Mücadele",
+                    "en": "Combating 'Text Neck' in 5 Minutes"
+                },
+                "category": {
+                    "tr": "Futbol",
+                    "en": "FOOTBALL"
+                },
+                "description": {
+                    "tr": "16 dk okuma • Sağlık Blogu",
+                    "en": "16 min read • Health Blog"
+                }
+            }
+        ]
+    },
+    "testimonials": {
+        "title": {
+            "tr": "Topluluğumuz Ne Diyor?",
+            "en": "What Our Community Says"
+        },
+        "description": {
+            "tr": "Wellcalm ile fiziksel sağlığını dönüştüren kişilerin gerçek hikayeleri.",
+            "en": "Real stories of people transforming their physical health with Wellcalm."
+        },
+        "items": [
+            {
+                "id": 1,
+                "rating": 5,
+                "text": {
+                    "tr": "Sırt ağrım için yapılan sanal seanslar dönüştürücüydü. İlk başta şüpheliydim ama uzmanın ekran başından bile detaylara olan hakimiyeti inanılmazdı.",
+                    "en": "The virtual sessions for my back pain were transformative. I was skeptical at first, but the expert's command of detail even from behind the screen was incredible."
+                },
+                "user": "Selin M.",
+                "location": "TEKNOLOJİ YÖNETİCİSİ"
+            },
+            {
+                "id": 2,
+                "rating": 5,
+                "text": {
+                    "tr": "Yıllardır spor sakatlıklarıyla uğraşıyorum. Wellcalm'ın mobilite akış programı, daha önce denediğim tüm fiziksel tedavi yöntemlerinden daha fazla hareket özgürlüğü sağladı.",
+                    "en": "I've been dealing with sports injuries for years. Wellcalm's mobility flow program provided more freedom of movement than all the physical treatment methods I've tried before."
+                },
+                "user": "Deniz L.",
+                "location": "AMATÖR SPORCU"
+            },
+            {
+                "id": 3,
+                "rating": 5,
+                "text": {
+                    "tr": "Ev ofisim için yapılan ergonomi değerlendirmesi ezber bozan bir deneyimdi. Duruş tavsiyelerini takip ettikten sonra günlük baş ağrılarım tamamen kayboldu.",
+                    "en": "The ergonomics assessment for my home office was a game-changing experience. After following the posture advice, my daily headaches completely disappeared."
+                },
+                "user": "Elif R.",
+                "location": "SERBEST TASARIMCI"
+            },
+            {
+                "id": 4,
+                "rating": 5,
+                "text": {
+                    "tr": "Ev ofisim için yapılan ergonomi değerlendirmesi ezber bozan bir deneyimdi. Duruş tavsiyelerini takip ettikten sonra günlük baş ağrılarım tamamen kayboldu.",
+                    "en": "The ergonomics assessment for my home office was a game-changing experience. After following the posture advice, my daily headaches completely disappeared."
+                },
+                "user": "Elif R.",
+                "location": "SERBEST TASARIMCI"
+            }
+        ]
+    },
+    "faq": {
+        "title": {
+            "tr": "Sıkça Sorulan Sorular",
+            "en": "Frequently Asked Questions"
+        },
+        "description": {
+            "tr": "Wellcalm Fiziksel Sağlık hakkında merak ettiğiniz her şey.",
+            "en": "Everything you wonder about Wellcalm Physical Health."
+        },
+        "items": [
+            {
+                "question": {
+                    "tr": "Online fiziksel seanslar nasıl işliyor?",
+                    "en": "How do online physical sessions work?"
+                },
+                "answer": {
+                    "tr": "Seanslarımız güvenli, yüksek çözünürlüklü video görüşmeleri aracılığıyla gerçekleştirilir. Uzmanımız hareketlerinizi gözlemler, düzeltici geri bildirimler verir ve egzersizler boyunca sizi tıpkı yüz yüze bir randevudaymış gibi gerçek zamanlı olarak yönlendirir.",
+                    "en": "Our sessions are conducted via secure, high-resolution video calls. Our expert observes your movements, provides corrective feedback, and guides you through the exercises in real-time, just as if you were in a face-to-face appointment."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Özel bir ekipmana ihtiyacım var mı?",
+                    "en": "Do I need any special equipment?"
+                },
+                "answer": {
+                    "tr": "Başlangıç programlarımızın çoğu vücut ağırlığı veya yaygın ev eşyaları kullanılarak tasarlanmıştır. İyileşmeniz için özel araçlar önerilirse, uzmanımız sizinle erişilebilir alternatifleri tartışacaktır.",
+                    "en": "Most of our starter programs are designed using body weight or common household items. If special tools are recommended for your recovery, our expert will discuss accessible alternatives with you."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Bu hizmet ciddi sakatlıklar için uygun mu?",
+                    "en": "Is this service suitable for serious injuries?"
+                },
+                "answer": {
+                    "tr": "Çok çeşitli durumlar için destek sağlıyoruz. İlk değerlendirmeniz sırasında fiziksel klinik müdahale gerektirdiğine karar verirsek, sizi yerel bir ortağımıza yönlendireceğiz.",
+                    "en": "We provide support for a wide range of conditions. If we decide during your initial evaluation that clinical physical intervention is required, we will refer you to a local partner."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Gelişimimi takip edebilir miyim?",
+                    "en": "Can I track my progress?"
+                },
+                "answer": {
+                    "tr": "Evet, Wellcalm uygulaması günlük egzersizlerinizi kaydedebileceğiniz, ağrı seviyelerinizi takip edebileceğiniz ve görsel grafikler aracılığıyla mobilitenizdeki iyileşmeleri görebileceğiniz bir panel içerir.",
+                    "en": "Yes, the Wellcalm app includes a panel where you can record your daily exercises, track your pain levels, and see the improvements in your mobility through visual graphs."
+                }
+            }
+        ]
+    },
+    "cta": {
+        "title": {
+            "tr": "Vücudunuza iyi bakmaya hemen başlayın",
+            "en": "Start taking good care of your body now"
+        },
+        "description": {
+            "tr": "Uzman fizyoterapistlerimizle tanışın ve ağrısız bir hayata ilk adımı atın.",
+            "en": "Meet our expert physiotherapists and take the first step towards a pain-free life."
+        },
+        "primaryAction": {
+            "tr": "Online Seans Al",
+            "en": "Book Online Session"
+        },
+        "primaryActionLink": "/auth/register",
+        "secondaryAction": {
+            "tr": "Hareket Kütüphanesi",
+            "en": "Movement Library"
+        },
+        "secondaryActionLink": "/#experts"
+    }
+}

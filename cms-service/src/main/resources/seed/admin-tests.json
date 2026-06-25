@@ -1,0 +1,459 @@
+{
+    "tests": [
+        {
+            "id": "test-001",
+            "title": "Stres Düzeyi Testi",
+            "slug": "stres-duzeyi-testi",
+            "description": "Bu test, günlük yaşamınızdaki stres düzeyinizi ölçmenize yardımcı olur.",
+            "category": "Psikoloji",
+            "duration": 5,
+            "questionsCount": 10,
+            "status": "published",
+            "questions": [
+                {
+                    "id": "q1",
+                    "text": "Son bir ayda beklenmedik durumlar karşısında ne sıklıkla bunaldınız?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiçbir zaman"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Nadiren"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Bazen"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Sık sık"
+                        },
+                        {
+                            "value": 4,
+                            "text": "Çok sık"
+                        }
+                    ]
+                },
+                {
+                    "id": "q2",
+                    "text": "Hayatınızdaki önemli şeyleri kontrol edemediğinizi ne sıklıkla hissettiniz?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiçbir zaman"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Nadiren"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Bazen"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Sık sık"
+                        },
+                        {
+                            "value": 4,
+                            "text": "Çok sık"
+                        }
+                    ]
+                },
+                {
+                    "id": "q3",
+                    "text": "Son bir ayda kendinizi sinirli ve stresli hissettiniz mi?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiçbir zaman"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Nadiren"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Bazen"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Sık sık"
+                        },
+                        {
+                            "value": 4,
+                            "text": "Çok sık"
+                        }
+                    ]
+                },
+                {
+                    "id": "q4",
+                    "text": "Günlük sorunlarınızla başa çıkabildiğinizi ne sıklıkla hissettiniz?",
+                    "options": [
+                        {
+                            "value": 4,
+                            "text": "Hiçbir zaman"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Nadiren"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Bazen"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Sık sık"
+                        },
+                        {
+                            "value": 0,
+                            "text": "Çok sık"
+                        }
+                    ]
+                },
+                {
+                    "id": "q5",
+                    "text": "Her şeyin kontrolünüz altında olduğunu ne sıklıkla hissettiniz?",
+                    "options": [
+                        {
+                            "value": 4,
+                            "text": "Hiçbir zaman"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Nadiren"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Bazen"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Sık sık"
+                        },
+                        {
+                            "value": 0,
+                            "text": "Çok sık"
+                        }
+                    ]
+                }
+            ],
+            "results": [
+                {
+                    "minScore": 0,
+                    "maxScore": 6,
+                    "title": "Düşük Stres",
+                    "description": "Stres düzeyiniz normal sınırlar içinde. Günlük yaşamınızda stresle başa çıkma konusunda başarılısınız.",
+                    "recommendation": "Mevcut sağlıklı alışkanlıklarınızı sürdürün. Düzenli egzersiz ve sağlıklı beslenme ile bu durumu koruyabilirsiniz.",
+                    "color": "success"
+                },
+                {
+                    "minScore": 7,
+                    "maxScore": 13,
+                    "title": "Orta Stres",
+                    "description": "Belirli bir miktar stres yaşıyorsunuz. Bu seviye yaygındır ancak dikkat edilmesi gereken bazı alanlar olabilir.",
+                    "recommendation": "Gevşeme teknikleri ve düzenli molalar vermeyi deneyin. Nefes egzersizleri ve meditasyon faydalı olabilir.",
+                    "color": "warning"
+                },
+                {
+                    "minScore": 14,
+                    "maxScore": 20,
+                    "title": "Yüksek Stres",
+                    "description": "Stres düzeyiniz yüksek. Bu durum fiziksel ve mental sağlığınızı olumsuz etkileyebilir.",
+                    "recommendation": "Bir psikolog ile görüşmenizi öneririz. WellCalm üzerinden randevu alarak profesyonel destek alabilirsiniz.",
+                    "color": "error"
+                }
+            ],
+            "completedCount": 2450
+        },
+        {
+            "id": "test-002",
+            "title": "Anksiyete Değerlendirme Testi",
+            "slug": "anksiyete-degerlendirme-testi",
+            "description": "GAD-7 ölçeğine dayalı anksiyete değerlendirme testi.",
+            "category": "Psikoloji",
+            "duration": 3,
+            "questionsCount": 7,
+            "status": "published",
+            "questions": [
+                {
+                    "id": "q1",
+                    "text": "Son 2 haftada sinirli, endişeli veya gergin hissetme durumunuz nasıldı?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiç"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Birkaç gün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Günlerin yarısından fazlası"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Neredeyse her gün"
+                        }
+                    ]
+                },
+                {
+                    "id": "q2",
+                    "text": "Endişelenmeyi durduramama veya kontrol edememe durumunuz nasıldı?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiç"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Birkaç gün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Günlerin yarısından fazlası"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Neredeyse her gün"
+                        }
+                    ]
+                },
+                {
+                    "id": "q3",
+                    "text": "Farklı konularla ilgili çok fazla endişelenme durumunuz nasıldı?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiç"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Birkaç gün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Günlerin yarısından fazlası"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Neredeyse her gün"
+                        }
+                    ]
+                },
+                {
+                    "id": "q4",
+                    "text": "Gevşeyememe veya rahatlayamama durumunuz nasıldı?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiç"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Birkaç gün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Günlerin yarısından fazlası"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Neredeyse her gün"
+                        }
+                    ]
+                },
+                {
+                    "id": "q5",
+                    "text": "O kadar huzursuz olma ki yerinde duramama durumunuz nasıldı?",
+                    "options": [
+                        {
+                            "value": 0,
+                            "text": "Hiç"
+                        },
+                        {
+                            "value": 1,
+                            "text": "Birkaç gün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Günlerin yarısından fazlası"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Neredeyse her gün"
+                        }
+                    ]
+                }
+            ],
+            "results": [
+                {
+                    "minScore": 0,
+                    "maxScore": 4,
+                    "title": "Minimal Anksiyete",
+                    "description": "Anksiyete belirtileriniz minimal düzeyde. Normal yaşam aktivitelerinizi etkilemiyor.",
+                    "recommendation": "Şu anki ruh sağlığınız iyi durumda. Stres yönetimi tekniklerini uygulamaya devam edin.",
+                    "color": "success"
+                },
+                {
+                    "minScore": 5,
+                    "maxScore": 9,
+                    "title": "Hafif Anksiyete",
+                    "description": "Hafif düzeyde anksiyete belirtileri gösteriyorsunuz.",
+                    "recommendation": "Düzenli egzersiz, meditasyon ve sağlıklı uyku düzeni ile bu belirtileri azaltabilirsiniz.",
+                    "color": "success"
+                },
+                {
+                    "minScore": 10,
+                    "maxScore": 14,
+                    "title": "Orta Düzey Anksiyete",
+                    "description": "Orta düzeyde anksiyete belirtileri yaşıyorsunuz. Bu durum günlük yaşamınızı etkileyebilir.",
+                    "recommendation": "Bir psikolog ile görüşmenizi öneririz. Profesyonel destek bu süreçte size yardımcı olabilir.",
+                    "color": "warning"
+                },
+                {
+                    "minScore": 15,
+                    "maxScore": 21,
+                    "title": "Şiddetli Anksiyete",
+                    "description": "Şiddetli anksiyete belirtileri gösteriyorsunuz. Bu durum acil müdahale gerektirebilir.",
+                    "recommendation": "En kısa sürede bir psikolog veya psikiyatrist ile görüşmenizi önemle tavsiye ederiz.",
+                    "color": "error"
+                }
+            ],
+            "completedCount": 1820
+        },
+        {
+            "id": "test-003",
+            "title": "Beslenme Alışkanlıkları Testi",
+            "slug": "beslenme-aliskanliklari-testi",
+            "description": "Beslenme alışkanlıklarınızı değerlendirin.",
+            "category": "Beslenme",
+            "duration": 4,
+            "questionsCount": 8,
+            "status": "published",
+            "questions": [
+                {
+                    "id": "q1",
+                    "text": "Günde kaç öğün yemek yersiniz?",
+                    "options": [
+                        {
+                            "value": 1,
+                            "text": "1-2 öğün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "3 öğün"
+                        },
+                        {
+                            "value": 3,
+                            "text": "3 ana + 2 ara öğün"
+                        }
+                    ]
+                },
+                {
+                    "id": "q2",
+                    "text": "Günde kaç litre su içersiniz?",
+                    "options": [
+                        {
+                            "value": 1,
+                            "text": "1 litreden az"
+                        },
+                        {
+                            "value": 2,
+                            "text": "1-2 litre"
+                        },
+                        {
+                            "value": 3,
+                            "text": "2 litreden fazla"
+                        }
+                    ]
+                },
+                {
+                    "id": "q3",
+                    "text": "Haftada kaç porsiyon sebze/meyve tüketirsiniz?",
+                    "options": [
+                        {
+                            "value": 1,
+                            "text": "5'ten az"
+                        },
+                        {
+                            "value": 2,
+                            "text": "5-10 porsiyon"
+                        },
+                        {
+                            "value": 3,
+                            "text": "10'dan fazla"
+                        }
+                    ]
+                },
+                {
+                    "id": "q4",
+                    "text": "Fast food/hazır gıda tüketim sıklığınız nedir?",
+                    "options": [
+                        {
+                            "value": 1,
+                            "text": "Her gün"
+                        },
+                        {
+                            "value": 2,
+                            "text": "Haftada 2-3 kez"
+                        },
+                        {
+                            "value": 3,
+                            "text": "Ayda birkaç kez veya hiç"
+                        }
+                    ]
+                }
+            ],
+            "results": [
+                {
+                    "minScore": 0,
+                    "maxScore": 6,
+                    "title": "Dikkat Edilmeli",
+                    "description": "Beslenme alışkanlıklarınızda iyileştirme yapılması önerilir.",
+                    "recommendation": "Bir diyetisyen ile görüşerek kişiselleştirilmiş bir beslenme planı oluşturabilirsiniz.",
+                    "color": "error"
+                },
+                {
+                    "minScore": 7,
+                    "maxScore": 9,
+                    "title": "Orta Düzey",
+                    "description": "Beslenmeniz orta düzeyde. Bazı alanlarda iyileştirmeler yapabilirsiniz.",
+                    "recommendation": "Su tüketimini artırın ve işlenmiş gıdaları azaltmayı deneyin.",
+                    "color": "warning"
+                },
+                {
+                    "minScore": 10,
+                    "maxScore": 12,
+                    "title": "İyi Beslenme",
+                    "description": "Beslenme alışkanlıklarınız oldukça iyi durumda!",
+                    "recommendation": "Mevcut sağlıklı alışkanlıklarınızı sürdürün. Harika gidiyorsunuz!",
+                    "color": "success"
+                }
+            ],
+            "completedCount": 980
+        },
+        {
+            "id": "test-004",
+            "title": "Postür Değerlendirme Testi",
+            "slug": "postur-degerlendirme-testi",
+            "description": "Duruş bozukluğu riskinizi değerlendirin.",
+            "category": "Fizyoterapi",
+            "duration": 3,
+            "questionsCount": 6,
+            "status": "draft",
+            "questions": [],
+            "results": [],
+            "completedCount": 0
+        }
+    ],
+    "categories": [
+        "Psikoloji",
+        "Beslenme",
+        "Fizyoterapi"
+    ]
+}

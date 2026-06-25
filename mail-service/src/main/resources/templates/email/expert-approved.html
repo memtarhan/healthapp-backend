@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="tr">
+<head><meta charset="UTF-8"/><title>Başvurunuz Onaylandı</title></head>
+<body style="font-family:Arial,sans-serif;background:#f5f5f5;margin:0;padding:20px;">
+<table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
+  <table width="600" cellpadding="0" cellspacing="0" style="background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1);">
+    <tr><td style="background:#10b981;padding:30px;text-align:center;">
+      <h1 style="color:#fff;margin:0;font-size:24px;">WellCalm</h1>
+    </td></tr>
+    <tr><td style="padding:40px 30px;">
+      <h2 style="color:#333;margin-top:0;">Tebrikler, <span th:text="${name}">İsim</span>!</h2>
+      <p style="color:#555;line-height:1.6;">Uzman başvurunuz onaylandı. WellCalm ailesine hoş geldiniz!</p>
+      <div style="background:#ecfdf5;border-left:4px solid #10b981;padding:16px;border-radius:4px;margin:24px 0;">
+        <p style="margin:0;color:#333;font-weight:bold;">Giriş Bilgileriniz</p>
+        <p style="margin:8px 0 0;color:#555;font-size:14px;">Email adresinizi ve aşağıdaki geçici şifrenizi kullanarak giriş yapabilirsiniz:</p>
+        <p style="margin:12px 0 0;font-size:18px;font-weight:bold;color:#10b981;letter-spacing:2px;" th:text="${temporaryPassword}"></p>
+        <p style="margin:8px 0 0;color:#888;font-size:12px;">Guvenliginiz icin ilk giriste sifrenizi degistirmenizi oneririz.</p>
+      </div>
+      <div style="text-align:center;margin:24px 0;">
+        <a th:href="${loginLink}" style="background:#10b981;color:#fff;padding:14px 32px;border-radius:6px;text-decoration:none;font-weight:bold;display:inline-block;">
+          Giriş Yap
+        </a>
+      </div>
+    </td></tr>
+    <tr><td style="background:#f9f9f9;padding:20px 30px;text-align:center;border-top:1px solid #eee;">
+      <p style="color:#aaa;font-size:12px;margin:0;">WellCalm Ekibi</p>
+    </td></tr>
+  </table>
+</td></tr></table>
+</body>
+</html>

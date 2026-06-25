@@ -1,0 +1,380 @@
+{
+    "seo": {
+        "title": {
+            "tr": "Mental Sağlık Danışmanlığı | WellCalm",
+            "en": "Mental Health Counseling | WellCalm"
+        },
+        "description": {
+            "tr": "Zihinsel yolculuğunuz için şefkatli destek. Uzman psikologlarımızla online terapi ve danışmanlık hizmeti alın.",
+            "en": "Compassionate support for your mental journey. Get online therapy and counseling with our expert psychologists."
+        }
+    },
+    "hero": {
+        "badge": {
+            "tr": "Zihinsel Sağlık ve Farkındalık",
+            "en": "Mental Health & Mindfulness"
+        },
+        "title": {
+            "tr": "Zihinsel Yolculuğunuz İçin Şefkatli Destek",
+            "en": "Compassionate Support for Your Mental Journey"
+        },
+        "titleHighlight": {
+            "tr": "Şefkatli",
+            "en": "Compassionate"
+        },
+        "description": {
+            "tr": "Kendinizi daha iyi hissetmek ve zihinsel dengenizi bulmak için yanınızdayız. Alanında uzman danışmanlarımızla size en uygun desteği sağlıyoruz.",
+            "en": "We are here to help you feel better and find your mental balance. We provide the most suitable support with our expert counselors."
+        },
+        "primaryAction": {
+            "tr": "Yolculuğa Başla",
+            "en": "Start Your Journey"
+        },
+        "primaryActionLink": "/auth/register",
+        "secondaryAction": {
+            "tr": "Online Terapi",
+            "en": "Online Therapy"
+        },
+        "secondaryActionLink": "/experts",
+        "floatingCard": {
+            "title": {
+                "tr": "Şefkatli Destek",
+                "en": "Compassionate Support"
+            },
+            "subtitle": {
+                "tr": "Online terapi ve danışmanlık",
+                "en": "Online therapy and counseling"
+            }
+        },
+        "image": "/images/mental-health-hero.png"
+    },
+    "supportAreas": {
+        "title": {
+            "tr": "Destek Alanları",
+            "en": "Support Areas"
+        },
+        "description": {
+            "tr": "Uzmanlarımız aşağıdaki konularda size rehberlik etmeye hazır.",
+            "en": "Our experts are ready to guide you in the following areas."
+        },
+        "items": [
+            {
+                "id": "anxiety",
+                "icon": "i-lucide-brain",
+                "title": {
+                    "tr": "Anksiyete Yönetimi",
+                    "en": "Anxiety Management"
+                },
+                "shortDescription": {
+                    "tr": "Gündelik hayatınızı zorlaştıran endişe ve kaygılarla başa çıkmayı öğrenin.",
+                    "en": "Learn to cope with worries and anxieties that complicate your daily life."
+                },
+                "longDescription": {
+                    "tr": "Anksiyete, modern hayatın en yaygın psikolojik zorluklarından biridir. Uzman terapistlerimiz, bilişsel davranışçı terapi (BDT), maruz bırakma terapisi ve farkındalık teknikleri gibi kanıta dayalı yöntemlerle anksiyetenizi yönetmenize yardımcı olur. Panik atak, sosyal kaygı, yaygın anksiyete bozukluğu ve fobilerde profesyonel destek alabilirsiniz.",
+                    "en": "Anxiety is one of the most common psychological challenges of modern life. Our expert therapists help you manage your anxiety with evidence-based methods such as cognitive behavioral therapy (CBT), exposure therapy, and mindfulness techniques. You can get professional support for panic attacks, social anxiety, generalized anxiety disorder, and phobias."
+                }
+            },
+            {
+                "id": "stress",
+                "icon": "i-lucide-cloud-rain",
+                "title": {
+                    "tr": "Stres Yönetimi",
+                    "en": "Stress Management"
+                },
+                "shortDescription": {
+                    "tr": "İş veya özel hayatta biriken stres yükünü hafifletmek için stratejiler geliştirin.",
+                    "en": "Develop strategies to lighten the accumulated stress from work or personal life."
+                },
+                "longDescription": {
+                    "tr": "Kronik stres hem fiziksel hem zihinsel sağlığınızı olumsuz etkiler. Stres yönetimi programlarımızda, stres tetikleyicilerinizi belirlemenize, gevşeme teknikleri öğrenmenize ve günlük yaşamınızda uygulanabilir başa çıkma stratejileri geliştirmenize yardımcı oluyoruz. İş stresi, tükenmişlik sendromu ve yaşam değişikliklerine uyum konularında destek sağlıyoruz.",
+                    "en": "Chronic stress negatively affects both your physical and mental health. In our stress management programs, we help you identify your stress triggers, learn relaxation techniques, and develop practical coping strategies for daily life. We provide support for work stress, burnout syndrome, and adapting to life changes."
+                }
+            },
+            {
+                "id": "health",
+                "icon": "i-lucide-shield-plus",
+                "title": {
+                    "tr": "Sağlıklı İlişkiler",
+                    "en": "Healthy Relationships"
+                },
+                "shortDescription": {
+                    "tr": "Partneriniz, aileniz veya arkadaşlarınızla daha sağlıklı bağlar kurun.",
+                    "en": "Build healthier connections with your partner, family, or friends."
+                },
+                "longDescription": {
+                    "tr": "İlişki dinamiklerini anlamak ve sağlıklı sınırlar koymak, duygusal iyi oluşunuzun temelidir. Çift terapisi, aile danışmanlığı ve bireysel ilişki çalışmalarımızda iletişim becerilerinizi güçlendirmenize, çatışma çözme yöntemlerini öğrenmenize ve bağlanma stilinizi anlamanıza yardımcı oluyoruz.",
+                    "en": "Understanding relationship dynamics and setting healthy boundaries is the foundation of your emotional well-being. In our couples therapy, family counseling, and individual relationship work, we help you strengthen your communication skills, learn conflict resolution methods, and understand your attachment style."
+                }
+            },
+            {
+                "id": "depression",
+                "icon": "i-lucide-moon",
+                "title": {
+                    "tr": "Depresyon Desteği",
+                    "en": "Depression Support"
+                },
+                "shortDescription": {
+                    "tr": "Düşük moddan çıkmak ve hayata yeniden bağlanmak için yanınızdayız.",
+                    "en": "We are here to help you overcome low mood and reconnect with life."
+                },
+                "longDescription": {
+                    "tr": "Depresyon, motivasyon kaybı, sürekli üzüntü ve enerji düşüklüğüyle kendini gösteren ciddi bir ruh sağlığı durumudur. Uzmanlarımız, depresyonun altında yatan nedenleri keşfetmenize, düşünce kalıplarınızı yeniden şekillendirmenize ve günlük yaşama aktif katılımınızı artırmanıza destek verir. Gerektiğinde psikiyatrik yönlendirme de sağlıyoruz.",
+                    "en": "Depression is a serious mental health condition characterized by loss of motivation, persistent sadness, and low energy. Our experts help you discover the underlying causes of depression, reshape your thought patterns, and increase your active participation in daily life. We also provide psychiatric referrals when needed."
+                }
+            },
+            {
+                "id": "work-life",
+                "icon": "i-lucide-scale",
+                "title": {
+                    "tr": "İş-Yaşam Dengesi",
+                    "en": "Work-Life Balance"
+                },
+                "shortDescription": {
+                    "tr": "Kariyerinizle kişisel hayatınız arasında sağlıklı bir sınır çizin.",
+                    "en": "Draw a healthy boundary between your career and personal life."
+                },
+                "longDescription": {
+                    "tr": "İş ve özel yaşam arasındaki dengeyi kurmak, uzun vadeli mutluluk ve verimlilik için kritik öneme sahiptir. Zaman yönetimi, önceliklendirme, sınır koyma ve kendine bakım konularında pratik araçlar ve stratejiler sunarak hem kariyerinizde hem kişisel hayatınızda doyum bulmanıza yardımcı oluyoruz.",
+                    "en": "Establishing a balance between work and personal life is critical for long-term happiness and productivity. We help you find fulfillment in both your career and personal life by offering practical tools and strategies for time management, prioritization, boundary setting, and self-care."
+                }
+            },
+            {
+                "id": "self-growth",
+                "icon": "i-lucide-sprout",
+                "title": {
+                    "tr": "Öz Değer",
+                    "en": "Self-Worth"
+                },
+                "shortDescription": {
+                    "tr": "Kendi değerinizi keşfedin ve öz şefkatinizi güçlendirin.",
+                    "en": "Discover your own worth and strengthen your self-compassion."
+                },
+                "longDescription": {
+                    "tr": "Düşük öz değer, hayatınızın her alanını olumsuz etkileyebilir. Öz değer çalışmalarımızda, iç eleştirmeninizi tanımanıza, olumsuz inanç kalıplarını dönüştürmenize ve kendinize karşı şefkatli bir tutum geliştirmenize yardımcı oluyoruz. Kişisel güçlerinizi keşfetmek ve potansiyelinizi gerçekleştirmek için birlikte yol alıyoruz.",
+                    "en": "Low self-worth can negatively affect every area of your life. In our self-worth programs, we help you recognize your inner critic, transform negative belief patterns, and develop a compassionate attitude toward yourself. We walk together to discover your personal strengths and realize your potential."
+                }
+            }
+        ]
+    },
+    "howItWorks": {
+        "title": {
+            "tr": "Nasıl Çalışır?",
+            "en": "How It Works?"
+        },
+        "steps": [
+            {
+                "number": 1,
+                "title": {
+                    "tr": "İlk Tanışma",
+                    "en": "First Meeting"
+                },
+                "description": {
+                    "tr": "Formu doldurun ve uzmanlarımızla kısa bir ön görüşme yapın.",
+                    "en": "Fill out the form and have a brief initial consultation with our experts."
+                }
+            },
+            {
+                "number": 2,
+                "title": {
+                    "tr": "Uzman Eşleşmesi",
+                    "en": "Expert Matching"
+                },
+                "description": {
+                    "tr": "İhtiyaçlarınıza en uygun danışmanla sizi eşleştirelim.",
+                    "en": "Let us match you with the most suitable counselor for your needs."
+                }
+            },
+            {
+                "number": 3,
+                "title": {
+                    "tr": "İlk Seans Bağlantısı",
+                    "en": "First Session Connection"
+                },
+                "description": {
+                    "tr": "Size uygun olan vakitte seansınızı başlatın.",
+                    "en": "Start your session at a time that suits you."
+                }
+            },
+            {
+                "number": 4,
+                "title": {
+                    "tr": "Gelişimi Takip Et",
+                    "en": "Track Progress"
+                },
+                "description": {
+                    "tr": "Zihinsel sağlığınızdaki ilerlemeyi düzenli olarak izleyin.",
+                    "en": "Regularly monitor progress in your mental health."
+                }
+            }
+        ]
+    },
+    "resources": {
+        "title": {
+            "tr": "Rehber Kaynaklar",
+            "en": "Guide Resources"
+        },
+        "viewAll": {
+            "tr": "Hepsini Gör",
+            "en": "View All"
+        },
+        "items": [
+            {
+                "id": 1,
+                "title": {
+                    "tr": "Meditasyon Dersine Başlamalı mı?",
+                    "en": "Should You Start Meditation Classes?"
+                },
+                "subtitle": {
+                    "tr": "Rehber Video",
+                    "en": "Guide Video"
+                },
+                "image": "/images/resource-1.png",
+                "type": "video"
+            }
+        ]
+    },
+    "perspectives": {
+        "title": {
+            "tr": "Zihinsel Perspektifler",
+            "en": "Mental Perspectives"
+        },
+        "viewMore": {
+            "tr": "Hepsini Gör",
+            "en": "View All"
+        },
+        "items": [
+            {
+                "id": 1,
+                "category": {
+                    "tr": "Psikoloji ve Farkındalık",
+                    "en": "Psychology & Mindfulness"
+                },
+                "title": {
+                    "tr": "Pozitif Bir Bakış Açısı Zihni Neden Sakinleştirir?",
+                    "en": "Why Does a Positive Perspective Calm the Mind?"
+                },
+                "description": {
+                    "tr": "Pozitif düşünmenin zihinsel şifa sürecindeki etkilerini derinlemesine incelediğimiz yazımız...",
+                    "en": "Our article exploring the effects of positive thinking on the mental healing process..."
+                },
+                "link": "/blog/pozitif-bakis-acisi"
+            },
+            {
+                "id": 2,
+                "category": {
+                    "tr": "Farkındalık (Mindfulness)",
+                    "en": "Mindfulness"
+                },
+                "title": {
+                    "tr": "Dijital Detoks: İçsel Bir Yolculuk",
+                    "en": "Digital Detox: An Inner Journey"
+                },
+                "description": {
+                    "tr": "Giderek artan ekran sürelerinden kurtulup doğaya ve zihnimize dönmenin yolları...",
+                    "en": "Ways to break free from increasing screen time and return to nature and our minds..."
+                },
+                "link": "/blog/dijital-detoks"
+            }
+        ]
+    },
+    "testimonials": {
+        "title": {
+            "tr": "Kullanıcı Yorumları",
+            "en": "User Reviews"
+        },
+        "description": {
+            "tr": "Mutlu ve sağlıklı bir hayata odaklanan gerçek deneyimler.",
+            "en": "Real experiences focused on a happy and healthy life."
+        },
+        "items": [
+            {
+                "id": 1,
+                "rating": 5,
+                "text": {
+                    "tr": "Uzmanların yaklaşımı ve platformun kullanım kolaylığı harikaydı. Kendimi çok daha iyi hissediyorum.",
+                    "en": "The experts' approach and the platform's ease of use were wonderful. I feel much better."
+                },
+                "user": "Selim Y.",
+                "location": "İstanbul"
+            },
+            {
+                "id": 2,
+                "rating": 5,
+                "text": {
+                    "tr": "Dengemi kaybetmiştim ancak WellCalm desteğiyle taşlar yerine oturdu. Teşekkürler.",
+                    "en": "I had lost my balance, but with WellCalm's support, things fell into place. Thank you."
+                },
+                "user": "Merve K.",
+                "location": "Ankara"
+            },
+            {
+                "id": 3,
+                "rating": 5,
+                "text": {
+                    "tr": "Online seansların konforu ve uzman kalitesi çok memnun edici. Herkese tavsiye ederim.",
+                    "en": "The comfort of online sessions and the quality of experts are very satisfying. I recommend it to everyone."
+                },
+                "user": "Zekiye S.",
+                "location": "İzmir"
+            },
+            {
+                "id": 4,
+                "rating": 5,
+                "text": {
+                    "tr": "Online seansların konforu ve uzman kalitesi çok memnun edici. Herkese tavsiye ederim.",
+                    "en": "The comfort of online sessions and the quality of experts are very satisfying. I recommend it to everyone."
+                },
+                "user": "Zekiye S.",
+                "location": "İzmir"
+            }
+        ]
+    },
+    "faq": {
+        "title": {
+            "tr": "Sıkça Sorulan Sorular",
+            "en": "Frequently Asked Questions"
+        },
+        "items": [
+            {
+                "question": {
+                    "tr": "Seanslar kaç dakika sürmektedir?",
+                    "en": "How long do sessions last?"
+                },
+                "answer": {
+                    "tr": "Seanslar genellikle 45-50 dakika arasında sürer.",
+                    "en": "Sessions typically last between 45-50 minutes."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Online terapi gerçekten etkili mi?",
+                    "en": "Is online therapy really effective?"
+                },
+                "answer": {
+                    "tr": "Evet, bilimsel araştırmalar online terapinin birçok durumda yüz yüze kadar etkili olduğunu göstermektedir.",
+                    "en": "Yes, scientific research shows that online therapy is as effective as face-to-face therapy in many cases."
+                }
+            }
+        ]
+    },
+    "cta": {
+        "title": {
+            "tr": "Zihninize öncelik vermeye hazır mısınız?",
+            "en": "Are you ready to prioritize your mind?"
+        },
+        "description": {
+            "tr": "Şefkatli uzmanlarımızla yolculuğunuza bugünden başlayın.",
+            "en": "Start your journey today with our compassionate experts."
+        },
+        "primaryAction": {
+            "tr": "Hemen Başla",
+            "en": "Get Started"
+        },
+        "primaryActionLink": "/auth/register",
+        "secondaryAction": {
+            "tr": "Bir Danışmanla Konuş",
+            "en": "Talk to a Counselor"
+        },
+        "secondaryActionLink": "/#experts"
+    }
+}

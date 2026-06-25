@@ -1,0 +1,22 @@
+# Base Dockerfile for all services (uses pre-built JARs)
+# Usage: Build JAR first with 'mvn clean package -DskipTests', then use this Dockerfile
+
+ARG SERVICE_NAME
+ARG SERVICE_PORT
+
+FROM eclipse-temurin:21-jre-alpine
+
+ARG SERVICE_NAME
+ARG SERVICE_PORT
+
+WORKDIR /app
+
+# Copy pre-built JAR
+COPY ${SERVICE_NAME}/target/*.jar app.jar
+
+EXPOSE ${SERVICE_PORT}
+
+# Add healthcheck support
+RUN apk add --no-cache wget
+
+ENTRYPOINT ["java", "-jar", "app.jar"]

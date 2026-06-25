@@ -1,0 +1,386 @@
+{
+    "seo": {
+        "title": {
+            "tr": "Online Beslenme ve Diyetisyen Hizmeti | WellCalm",
+            "en": "Online Nutrition and Dietitian Service | WellCalm"
+        },
+        "description": {
+            "tr": "Modern yaşam için tasarlanmış kişiselleştirilmiş beslenme danışmanlığı. Bilimsel temelli planlarla vücudunuzu besleyin.",
+            "en": "Personalized nutrition counseling designed for modern life. Nourish your body with science-based plans."
+        }
+    },
+    "hero": {
+        "badge": {
+            "tr": "DENGELİ YAŞAM",
+            "en": "BALANCED LIFE"
+        },
+        "title": {
+            "tr": "Vücudunuzu Online Diyetisyen ile Besleyin.",
+            "en": "Nourish Your Body with an Online Dietitian."
+        },
+        "titleHighlight": {
+            "tr": "Online Diyetisyen",
+            "en": "Online Dietitian"
+        },
+        "description": {
+            "tr": "Modern yaşam için tasarlanmış kişiselleştirilmiş beslenme danışmanlığını deneyimleyin. Sürdürülebilirlik ve esenliğe odaklanan, bilimsel temelli planlar oluşturuyoruz.",
+            "en": "Experience personalized nutrition counseling designed for modern life. We create science-based plans focused on sustainability and well-being."
+        },
+        "primaryAction": {
+            "tr": "Planını Başlat",
+            "en": "Start Your Plan"
+        },
+        "primaryActionLink": "/auth/register",
+        "secondaryAction": {
+            "tr": "Örnek Menüleri Gör",
+            "en": "See Sample Menus"
+        },
+        "secondaryActionLink": "/experts",
+        "floatingCard": {
+            "title": {
+                "tr": "Bilimsel Temelli",
+                "en": "Science-Based"
+            },
+            "subtitle": {
+                "tr": "Kişiselleştirilmiş planlar",
+                "en": "Personalized plans"
+            }
+        },
+        "image": "/images/nutrition-hero.png"
+    },
+    "supportAreas": {
+        "title": {
+            "tr": "Hizmet Alanlarımız",
+            "en": "Our Service Areas"
+        },
+        "description": {
+            "tr": "Sağlığınızı içeriden dışarıya optimize etmek için tasarlanmış bütünsel beslenme yaklaşımları.",
+            "en": "Holistic nutrition approaches designed to optimize your health from the inside out."
+        },
+        "items": [
+            {
+                "id": "weight-control",
+                "icon": "i-lucide-scale",
+                "title": {
+                    "tr": "Kilo Kontrolü",
+                    "en": "Weight Control"
+                },
+                "shortDescription": {
+                    "tr": "Sezgisel ve bilimsel temelli beslenme alışkanlıkları ile vücut kompozisyonunuzu yönetmek için sürdürülebilir yaklaşımlar.",
+                    "en": "Sustainable approaches to manage your body composition with intuitive and science-based nutritional habits."
+                },
+                "longDescription": {
+                    "tr": "Kilo yönetimi sadece kalori saymak değildir; vücudunuzun biyolojisini ve psikolojisini anlamaktır. Uzman diyetisyenlerimiz, metabolizmanızı destekleyen, açlık krizlerini yöneten ve sosyal yaşamınızdan ödün vermeden hedeflerinize ulaşmanızı sağlayan kişiselleştirilmiş stratejiler sunar.",
+                    "en": "Weight management is not just about counting calories; it is about understanding your body's biology and psychology. Our expert dietitians provide personalized strategies that support your metabolism, manage hunger cravings, and allow you to reach your goals without sacrificing your social life."
+                }
+            },
+            {
+                "id": "sports-nutrition",
+                "icon": "i-lucide-dumbbell",
+                "title": {
+                    "tr": "Sporcu Beslenmesi",
+                    "en": "Sports Nutrition"
+                },
+                "shortDescription": {
+                    "tr": "Performansınızı zirveye taşıyacak, antrenman ve toparlanma süreçlerinizi destekleyen özel beslenme protokolleri.",
+                    "en": "Special nutrition protocols that support your training and recovery processes to take your performance to the peak."
+                },
+                "longDescription": {
+                    "tr": "Spor performansı mutfakta başlar. Antrenman öncesi enerji yüklemesi, antrenman sırası hidrasyon ve antrenman sonrası toparlanma (recovery) için makro ve mikro besin zamanlamasını optimize ediyoruz. İster amatör ister profesyonel olun, vücudunuzun yakıtını en verimli şekilde kullanmasını sağlıyoruz.",
+                    "en": "Sports performance starts in the kitchen. We optimize macro and micro nutrient timing for pre-workout energy loading, intra-workout hydration, and post-workout recovery. Whether you are an amateur or professional, we ensure your body uses its fuel in the most efficient way."
+                }
+            },
+            {
+                "id": "digestive-health",
+                "icon": "i-lucide-leaf",
+                "title": {
+                    "tr": "Sindirim Sağlığı",
+                    "en": "Digestive Health"
+                },
+                "shortDescription": {
+                    "tr": "Hem bağırsak hem de bağışıklık fonksiyonlarını destekleyen anti-enflamatuar gıda seçimleriyle mikrobiyomunuzu besleyin.",
+                    "en": "Nourish your microbiome with anti-inflammatory food choices that support both gut and immune functions."
+                },
+                "longDescription": {
+                    "tr": "Bağırsaklarımız 'ikinci beynimizdir'. Şişkinlik, gaz, huzursuz bağırsak sendromu (IBS) veya gıda intoleransları ile başa çıkmak için eliminasyon diyetleri ve bağırsak dostu beslenme planları uyguluyoruz. Mikrobiyom çeşitliliğini artırarak hem sindiriminizi hem de genel bağışıklığınızı güçlendiriyoruz.",
+                    "en": "Our gut is our 'second brain'. We implement elimination diets and gut-friendly nutrition plans to cope with bloating, gas, irritable bowel syndrome (IBS), or food intolerances. We strengthen both your digestion and overall immunity by increasing microbiome diversity."
+                }
+            },
+            {
+                "id": "hormonal-balance",
+                "icon": "i-lucide-flower",
+                "title": {
+                    "tr": "Hormonal Denge",
+                    "en": "Hormonal Balance"
+                },
+                "shortDescription": {
+                    "tr": "Kadın sağlığı, PCOS ve insülin direnci gibi durumlarda beslenmenin gücüyle dengeyi yeniden bulun.",
+                    "en": "Rediscover balance with the power of nutrition in conditions such as women's health, PCOS, and insulin resistance."
+                },
+                "longDescription": {
+                    "tr": "Hormonlarımız enerjimizden ruh halimize kadar her şeyi etkiler. İnsülin direnci yönetimi, tiroid sağlığı veya adet düzensizlikleri gibi konularda, kan şekerini dengeleyen ve hormonal sağlığı destekleyen spesifik beslenme modelleriyle sizi destekliyoruz.",
+                    "en": "Our hormones affect everything from our energy to our mood. We support you with specific nutrition models that balance blood sugar and support hormonal health in areas such as insulin resistance management, thyroid health, or menstrual irregularities."
+                }
+            },
+            {
+                "id": "healthy-aging",
+                "icon": "i-lucide-heart",
+                "title": {
+                    "tr": "Sağlıklı Yaşlanma",
+                    "en": "Healthy Aging"
+                },
+                "shortDescription": {
+                    "tr": "Uzun ömürlülük ve hücresel sağlık için antioksidan zengini beslenme rehberliği.",
+                    "en": "Antioxidant-rich nutritional guidance for longevity and cellular health."
+                },
+                "longDescription": {
+                    "tr": "Yaşlanma sürecini yavaşlatmak ve yaşam kalitesini artırmak için hücresel düzeyde beslenme kritik önem taşır. Anti-enflamatuar besinler, kas kütlesini koruyan protein yaklaşımları ve beyin sağlığını destekleyen gıdalarla, her yaşta en iyi halinizde kalmanız için yanınızdayız.",
+                    "en": "Nutrition at the cellular level is critical to slow down the aging process and increase quality of life. We are with you to stay at your best at every age with anti-inflammatory nutrients, protein approaches that protect muscle mass, and foods that support brain health."
+                }
+            },
+            {
+                "id": "mindful-eating",
+                "icon": "i-lucide-brain",
+                "title": {
+                    "tr": "Farkındalıklı Beslenme",
+                    "en": "Mindful Eating"
+                },
+                "shortDescription": {
+                    "tr": "Yemekle olan ilişkinizi iyileştirmek ve duygusal yemenin önüne geçmek için psikolojik destek.",
+                    "en": "Psychological support to improve your relationship with food and prevent emotional eating."
+                },
+                "longDescription": {
+                    "tr": "Neyi yediğiniz kadar, nasıl yediğiniz de önemlidir. Duygusal yeme atakları, stres kaynaklı beslenme ve yemek suçluluğu ile başa çıkmanıza yardımcı oluyoruz. Sezgisel beslenme teknikleriyle vücudunuzun açlık ve tokluk sinyallerini yeniden duymayı öğrenin.",
+                    "en": "What you eat is as important as how you eat. We help you cope with emotional eating episodes, stress-related nutrition, and food guilt. Learn to hear your body's hunger and fullness signals again with intuitive eating techniques."
+                }
+            }
+        ]
+    },
+    "howItWorks": {
+        "title": {
+            "tr": "Nasıl Çalışır?",
+            "en": "How It Works?"
+        },
+        "steps": [
+            {
+                "number": 1,
+                "title": {
+                    "tr": "Hedef Analizi",
+                    "en": "Goal Analysis"
+                },
+                "description": {
+                    "tr": "Sağlık geçmişinizi ve beslenme tercihlerinizi dijital portalımız üzerinden bizimle paylaşın.",
+                    "en": "Share your health history and nutritional preferences with us through our digital portal."
+                }
+            },
+            {
+                "number": 2,
+                "title": {
+                    "tr": "Eşleşme",
+                    "en": "Matching"
+                },
+                "description": {
+                    "tr": "Platformumuz, özel ihtiyaçlarınıza göre sizin için en ideal beslenme protokolünü belirler.",
+                    "en": "Our platform determines the most ideal nutritional protocol for you based on your specific needs."
+                }
+            },
+            {
+                "number": 3,
+                "title": {
+                    "tr": "Özel Kitaplık",
+                    "en": "Private Library"
+                },
+                "description": {
+                    "tr": "Kişiselleştirilmiş yol haritanıza ve 100’den fazla küratörlü tarif konseptine erişin.",
+                    "en": "Access your personalized roadmap and more than 100 curated recipe concepts."
+                }
+            },
+            {
+                "number": 4,
+                "title": {
+                    "tr": "Sürekli Gelişim",
+                    "en": "Continuous Progress"
+                },
+                "description": {
+                    "tr": "Planınızın yaşam tarzınızla birlikte gelişmesini sağlamak için düzenli takip ve güncellemeler.",
+                    "en": "Regular follow-ups and updates to ensure your plan evolves with your lifestyle."
+                }
+            }
+        ]
+    },
+    "resources": {
+        "title": {
+            "tr": "Beslenme Eğitimi",
+            "en": "Nutrition Education"
+        },
+        "items": [
+            {
+                "id": 1,
+                "vimeoId": "placeholder_nutrition_vimeo_1",
+                "title": {
+                    "tr": "Doğal Beslenmeye Giriş",
+                    "en": "Introduction to Natural Nutrition"
+                },
+                "subtitle": {
+                    "tr": "Seri: Temeller (12:45)",
+                    "en": "Series: Fundamentals (12:45)"
+                },
+                "image": "/images/nutrition-resource-1.png"
+            }
+        ]
+    },
+    "perspectives": {
+        "title": {
+            "tr": "Beslenme Rehberi",
+            "en": "Nutrition Guide"
+        },
+        "items": [
+            {
+                "id": 1,
+                "blogId": "blog_nutrition_1",
+                "category": {
+                    "tr": "BİLİMSEL GÜNCELLEME",
+                    "en": "SCIENTIFIC UPDATE"
+                },
+                "title": {
+                    "tr": "Hidrasyon ve Bilişsel Berraklık",
+                    "en": "Hydration and Cognitive Clarity"
+                },
+                "description": {
+                    "tr": "Hücresel hidrasyon ile profesyonel ortamlardaki zihinsel keskinlik arasındaki bağlantı.",
+                    "en": "The link between cellular hydration and mental acuity in professional environments."
+                }
+            },
+            {
+                "id": 2,
+                "blogId": "blog_nutrition_2",
+                "category": {
+                    "tr": "METABOLİK SAĞLIK",
+                    "en": "METABOLIC HEALTH"
+                },
+                "title": {
+                    "tr": "Haftalık Yemek Hazırlığı (Meal Prep)",
+                    "en": "Weekly Meal Preparation (Meal Prep)"
+                },
+                "description": {
+                    "tr": "Yoğun programlarda tutarlı besin alımı sağlamak için pratik mutfak sistemleri.",
+                    "en": "Practical kitchen systems to ensure consistent nutrient intake in busy schedules."
+                }
+            }
+        ]
+    },
+    "testimonials": {
+        "title": {
+            "tr": "Kullanıcı Yorumları",
+            "en": "User Reviews"
+        },
+        "description": {
+            "tr": "Bilinçli beslenmenin üyelerimizin günlük yaşamını nasıl değiştirdiğini keşfedin.",
+            "en": "Discover how conscious nutrition has changed the daily lives of our members."
+        },
+        "items": [
+            {
+                "id": 1,
+                "rating": 5,
+                "text": {
+                    "tr": "Kişiselleştirilmiş tarifler yemekle olan ilişki mi tamamen değiştirdi. Artık öğleden sonraları halsiz hissetmiyorum ve sonunda sürdürülebilir bir rutin buldum.",
+                    "en": "Personalized recipes completely changed my relationship with food. I no longer feel sluggish in the afternoons and have finally found a sustainable routine."
+                },
+                "user": "Selin Yılmaz",
+                "location": "AKTİF ÜYE"
+            },
+            {
+                "id": 2,
+                "rating": 5,
+                "text": {
+                    "tr": "Beslenme için yapay zeka eşleşmesine şüpheyle yaklaşıyordum ancak aldığım protokol tam isabetti. Diyet kısıtlamalarıma saygı duyarken inanılmaz derecede çeşitliydi.",
+                    "en": "I was skeptical about AI matching for nutrition, but the protocol I received was spot on. It was incredibly diverse while respecting my dietary restrictions."
+                },
+                "user": "Can Demir",
+                "location": "ENERJİ PLANI ÜYESİ"
+            },
+            {
+                "id": 3,
+                "rating": 5,
+                "text": {
+                    "tr": "Hidrasyon bilgileri odaklanmam için bir dönüm noktası oldu. Hayatımı tamamen elden geçirmeyi gerektirmeyen basit, bilim destekli değişiklikler. Wellcalm’ı kesinlikle öneririm.",
+                    "en": "Hydration information was a turning point for my focus. Simple, science-backed changes that don't require a complete overhaul of my life. I highly recommend Wellcalm."
+                },
+                "user": "Merve Kaya",
+                "location": "WELLNESS YOLCUSU"
+            }
+        ]
+    },
+    "faq": {
+        "title": {
+            "tr": "Sıkça Sorulan Sorular",
+            "en": "Frequently Asked Questions"
+        },
+        "description": {
+            "tr": "Beslenme programlarımız hakkında bilmeniz gereken her şey.",
+            "en": "Everything you need to know about our nutrition programs."
+        },
+        "items": [
+            {
+                "question": {
+                    "tr": "Beslenme planları nasıl çalışır?",
+                    "en": "How do nutrition plans work?"
+                },
+                "answer": {
+                    "tr": "Planlarımız doğal gıdalar ve sürdürülebilir alışkanlıklar temeli üzerine kuruludur. Hedeflerinizi değerlendirdikten sonra, alışveriş listeleri, ön zamanlama önerileri ve geniş bir özelleştirilebilir tarif kitaplığını içeren yapılandırılmış bir yol haritası sunuyoruz.",
+                    "en": "Our plans are based on natural foods and sustainable habits. After evaluating your goals, we provide a structured roadmap that includes shopping lists, pre-timing suggestions, and a wide library of customizable recipes."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Diyet kısıtlamalarıyla planları takip edebilir miyim?",
+                    "en": "Can I follow the plans with dietary restrictions?"
+                },
+                "answer": {
+                    "tr": "Kesinlikle. Platformumuz vegan, glütensiz, ketojenik veya spesifik gıda alerjileri gibi kısıtlamaları dikkate alarak size en uygun alternatifleri sunar.",
+                    "en": "Absolutely. Our platform offers you the best alternatives considering restrictions such as vegan, gluten-free, ketogenic, or specific food allergies."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Sürekli destek var mı?",
+                    "en": "Is there continuous support?"
+                },
+                "answer": {
+                    "tr": "Evet, uzman diyetisyenlerimizle düzenli online görüşmeler yapabilir ve uygulama içi mesajlaşma yoluyla sorularınızı dilediğiniz zaman sorabilirsiniz.",
+                    "en": "Yes, you can have regular online meetings with our expert dietitians and ask your questions at any time through in-app messaging."
+                }
+            },
+            {
+                "question": {
+                    "tr": "Ne kadar sürede sonuç alabilirim?",
+                    "en": "How long until I see results?"
+                },
+                "answer": {
+                    "tr": "Sonuçlar kişiden kişiye değişmekle birlikte, enerjinizdeki artışı ve sindiriminizdeki rahatlamayı ilk birkaç hafta içinde hissetmeye başlarsınız. Sürdürülebilir kilo değişimi için ise 3-6 aylık tutarlı bir takip öneriyoruz.",
+                    "en": "While results vary from person to person, you will start to feel the increase in your energy and the relief in your digestion within the first few weeks. We recommend consistent follow-up for 3-6 months for sustainable weight change."
+                }
+            }
+        ]
+    },
+    "cta": {
+        "title": {
+            "tr": "Beslenme alışkanlıklarınızı dönüştürmeye hazır mısınız?",
+            "en": "Ready to transform your eating habits?"
+        },
+        "description": {
+            "tr": "Size özel beslenme planınızla daha enerjik ve sağlıklı bir hayata bugün adım atın.",
+            "en": "Step into a more energetic and healthy life today with your personalized nutrition plan."
+        },
+        "primaryAction": {
+            "tr": "Planını Başlat",
+            "en": "Start Your Plan"
+        },
+        "primaryActionLink": "/auth/register",
+        "secondaryAction": {
+            "tr": "Örnek Menüleri Gör",
+            "en": "See Sample Menus"
+        },
+        "secondaryActionLink": "/#experts"
+    }
+}
